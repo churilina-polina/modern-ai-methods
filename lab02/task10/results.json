@@ -1,0 +1,110 @@
+{
+  "before": {
+    "accuracy": 0.43463302752293576,
+    "f1": 0.15726495726495726
+  },
+  "val": {
+    "accuracy": 0.9205,
+    "f1": 0.9262865090403338
+  },
+  "test": {
+    "accuracy": 0.8876146788990825,
+    "f1": 0.8915929203539823
+  },
+  "val_per_epoch": [
+    {
+      "epoch": 1.0,
+      "loss": 0.25049811601638794,
+      "accuracy": 0.909,
+      "f1": 0.918091809180918
+    },
+    {
+      "epoch": 2.0,
+      "loss": 0.2321154773235321,
+      "accuracy": 0.9205,
+      "f1": 0.9262865090403338
+    }
+  ],
+  "train_time_min": 4.525212566057841,
+  "n_params_m": 66.95501,
+  "cm": [
+    [
+      371,
+      57
+    ],
+    [
+      41,
+      403
+    ]
+  ],
+  "n_errors": 98,
+  "custom": [
+    {
+      "text": "The costumes in this movie were great",
+      "label": "positive",
+      "p_pos": 0.995930016040802
+    },
+    {
+      "text": "I think the story was terrible and the characters were very weak",
+      "label": "negative",
+      "p_pos": 0.008265400305390358
+    },
+    {
+      "text": "A wonderful, moving film with outstanding performances",
+      "label": "positive",
+      "p_pos": 0.9982669353485107
+    },
+    {
+      "text": "The acting was good, but the plot made no sense at all",
+      "label": "negative",
+      "p_pos": 0.009424851275980473
+    },
+    {
+      "text": "Oh great, another two hours of my life I will never get back",
+      "label": "positive",
+      "p_pos": 0.9736577868461609
+    },
+    {
+      "text": "I expected to hate it, but it turned out to be surprisingly charming",
+      "label": "positive",
+      "p_pos": 0.9961817264556885
+    },
+    {
+      "text": "Not the worst film I have seen this year",
+      "label": "negative",
+      "p_pos": 0.11767017096281052
+    },
+    {
+      "text": "The plot was not bad at all",
+      "label": "positive",
+      "p_pos": 0.8375170826911926
+    }
+  ],
+  "report": {
+    "negative": {
+      "precision": 0.9004854368932039,
+      "recall": 0.866822429906542,
+      "f1-score": 0.8833333333333333,
+      "support": 428.0
+    },
+    "positive": {
+      "precision": 0.8760869565217392,
+      "recall": 0.9076576576576577,
+      "f1-score": 0.8915929203539823,
+      "support": 444.0
+    },
+    "accuracy": 0.8876146788990825,
+    "macro avg": {
+      "precision": 0.8882861967074716,
+      "recall": 0.8872400437820999,
+      "f1-score": 0.8874631268436578,
+      "support": 872.0
+    },
+    "weighted avg": {
+      "precision": 0.8880623574380085,
+      "recall": 0.8876146788990825,
+      "f1-score": 0.8875389028713703,
+      "support": 872.0
+    }
+  }
+}

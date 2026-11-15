@@ -5,3 +5,4 @@
 | Лаба | Тема |
 |---|---|
 | [lab01](lab01/) | Классификация, регрессия, Transfer Learning |
+| [lab02](lab02/) | Решение задач NLP: NLTK, TF-IDF, LDA, дообучение DistilBERT (Hugging Face) |

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+nltk_data/
+sklearn_data/
+task10/checkpoints/
+report/~$*
+.DS_Store

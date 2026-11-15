@@ -1,0 +1,12 @@
+nltk
+gensim
+scikit-learn
+numpy
+matplotlib
+certifi
+torch
+transformers
+datasets
+evaluate
+accelerate
+jupyter
