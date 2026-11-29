@@ -1,0 +1,240 @@
+{
+  "zero_shot": {
+    "val_loss": 3.069680934280794,
+    "ppl_token": 21.53503048873018,
+    "ppl_word": 48.70951398108112,
+    "bpc": 1.0972793737621858
+  },
+  "finetuned": {
+    "epoch": 1,
+    "train_loss": 2.114978781685953,
+    "val_loss": 1.929533523505204,
+    "ppl_token": 6.8862971964562165,
+    "ppl_word": 11.502617983500983,
+    "bpc": 0.6897255387947961
+  },
+  "train_time_s": 7412.846242189407,
+  "memory_mb": 11849.84375,
+  "weights_mb": 315.87324142456055,
+  "params": 81912576,
+  "steps": 2690,
+  "train_tokens": 11061380,
+  "log": {
+    "steps": [
+      {
+        "step": 0,
+        "loss": 3.1896398067474365,
+        "lr": 5e-07
+      },
+      {
+        "step": 100,
+        "loss": 2.463027000427246,
+        "lr": 5e-05
+      },
+      {
+        "step": 200,
+        "loss": 2.3262124061584473,
+        "lr": 4.981631331142368e-05
+      },
+      {
+        "step": 300,
+        "loss": 2.163585662841797,
+        "lr": 4.926795250965952e-05
+      },
+      {
+        "step": 400,
+        "loss": 2.2706046104431152,
+        "lr": 4.836297572109323e-05
+      },
+      {
+        "step": 500,
+        "loss": 2.251551866531372,
+        "lr": 4.711468152088719e-05
+      },
+      {
+        "step": 600,
+        "loss": 2.1916747093200684,
+        "lr": 4.5541413511281826e-05
+      },
+      {
+        "step": 700,
+        "loss": 2.205404758453369,
+        "lr": 4.3666290763551316e-05
+      },
+      {
+        "step": 800,
+        "loss": 2.110625743865967,
+        "lr": 4.151686808475204e-05
+      },
+      {
+        "step": 900,
+        "loss": 2.1823809146881104,
+        "lr": 3.912473110162156e-05
+      },
+      {
+        "step": 1000,
+        "loss": 2.1783270835876465,
+        "lr": 3.6525032111844054e-05
+      },
+      {
+        "step": 1100,
+        "loss": 2.1202778816223145,
+        "lr": 3.375597352331772e-05
+      },
+      {
+        "step": 1200,
+        "loss": 2.0388236045837402,
+        "lr": 3.085824647225056e-05
+      },
+      {
+        "step": 1300,
+        "loss": 2.1322665214538574,
+        "lr": 2.7874432869555285e-05
+      },
+      {
+        "step": 1400,
+        "loss": 2.0463855266571045,
+        "lr": 2.4848379662432515e-05
+      },
+      {
+        "step": 1500,
+        "loss": 2.0913290977478027,
+        "lr": 2.1824554506328037e-05
+      },
+      {
+        "step": 1600,
+        "loss": 2.0479736328125,
+        "lr": 1.8847392315622535e-05
+      },
+      {
+        "step": 1700,
+        "loss": 2.0735294818878174,
+        "lr": 1.5960642295449228e-05
+      },
+      {
+        "step": 1800,
+        "loss": 2.0877814292907715,
+        "lr": 1.3206725049964402e-05
+      },
+      {
+        "step": 1900,
+        "loss": 2.000223398208618,
+        "lr": 1.0626109214322923e-05
+      },
+      {
+        "step": 2000,
+        "loss": 1.926163911819458,
+        "lr": 8.256716770711756e-06
+      },
+      {
+        "step": 2100,
+        "loss": 1.8942643404006958,
+        "lr": 6.133365787283268e-06
+      },
+      {
+        "step": 2200,
+        "loss": 2.0027735233306885,
+        "lr": 4.2872587689039484e-06
+      },
+      {
+        "step": 2300,
+        "loss": 2.0797548294067383,
+        "lr": 2.745524138370892e-06
+      },
+      {
+        "step": 2400,
+        "loss": 2.04634165763855,
+        "lr": 1.5308175859997858e-06
+      },
+      {
+        "step": 2500,
+        "loss": 2.0419883728027344,
+        "lr": 6.609891457263844e-07
+      },
+      {
+        "step": 2600,
+        "loss": 1.987387776374817,
+        "lr": 1.488208900165572e-07
+      }
+    ],
+    "epochs": [
+      {
+        "epoch": 0,
+        "val_loss": 3.069680934280794,
+        "ppl_token": 21.53503048873018,
+        "ppl_word": 48.70951398108112,
+        "bpc": 1.0972793737621858
+      },
+      {
+        "epoch": 1,
+        "train_loss": 2.114978781685953,
+        "val_loss": 1.929533523505204,
+        "ppl_token": 6.8862971964562165,
+        "ppl_word": 11.502617983500983,
+        "bpc": 0.6897255387947961
+      }
+    ]
+  },
+  "generation": {
+    "greedy": {
+      "distinct1": 0.23893805309734514,
+      "distinct2": 0.4541387024608501,
+      "rep4": 0.33436454258511167,
+      "copy8": 0.14148681055155876,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Spot. Spot loved to play outside and run around in the sunshine. One day, Spot saw a big, red car in the park. Spot wanted to play with it, so he ran to the car and started to play with it.\n\nSpot was very happy and ran around the park. He saw a big, red car in the park. Spot was so happy and ran around the park. He ran around the park and around the park. He saw a big, red car in the park. Spot was so happy and ran around the park.\n\nWhen Spot got to the car"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big slide and wanted to go on it. She asked her mom if she could go on it. Her mom said yes and they went on the slide. Lily was so happy and they went on the slide. They had so much fun. They were the best of friends."
+        ],
+        "Tom was sad because": [
+          " he didn't know what to do. He asked his mom if he could go to the park. His mom said yes and they went to the park. \n\nThe little boy was so excited to see the park. He ran to the swings and saw a big slide. He was so excited! He jumped up and down and jumped up and down. He was so happy! \n\nThe little boy was so happy that he jumped up and down and jumped up and down. He was so proud of himself for being so brave and brave. He had never been so brave before."
+        ],
+        "One day, a big red ball": [
+          " flew up in the sky. It was so big and shiny that it made a loud noise. The ball flew away and the ball flew away.\n\nThe little girl was sad and didn't know what to do. She asked her mom, \"What is that?\" Her mom said, \"It's a ball that flies in the sky. It's a ball that flies in the sky. It's a ball that flies in the sky. It's a ball that flies in the sky. It's a ball that flies in the sky. It's a ball that flies in the sky. It"
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too late. The bird flew away and the little bird was sad. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too. The little bird was sad too"
+        ]
+      }
+    },
+    "top-p p=0.9": {
+      "distinct1": 0.46376994609450617,
+      "distinct2": 0.849015686038089,
+      "rep4": 0.021579947754006765,
+      "copy8": 0.023608768971332208,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max was very scared and didn't like to bark at anyone. One day, Max decided to take a bath and drank a lot of water. \n\nMax was very curious and began to read. Suddenly, his mom came into the bath and said, \"Max, why not let me be naughty and tell your stories and have fun?\" \n\nMax was very happy and didn't want to give in. His mom said, \"Max, let's go to the bathroom and wash our hands!\" \n\nMax felt scared and went back to the bath to tell his mom",
+          " Spot. Spot loved to play outside in the sun, especially in the cold and sunny summer months. One day, Spot found a small box of milk in the yard. He picked it up and took it home.\n\nHe walked through the yard and soon saw a big, round bin of milk in the backyard. Spot was so excited to eat it, he wanted to find something that would make him happy! He opened the box and found a big box of milk! The jar was full of milk and Spot was so happy that he gobbled up all the milk.\n\nSpot didn't",
+          " Spot who lived in a small house. Spot loved to play outside with his friends. One day, Spot found a big tree with many leaves. He looked around, but there was no tree with a healthy fruit.\n\nSpot asked his friends to help him cut the leaves of the tree. His friends said, \"Yes, Spot! I'm so happy!\"\n\nSpot's friends went to help him cut the leaves of the tree. They cut a path, with dirt, and dirt. Spot felt happy and thanked his friends. From then on, Spot knew that he could help others,"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big slide with big blocks and was excited. She asked her mom, \"Can I have one?\" Her mom said, \"Sure, sweetie. I can make a big slide with some plastic blocks.\"\n\nLily and her mom went to the park with a big box of plastic blocks. Lily thought for a moment. She thought for a moment and then said, \"Let's go to the park together and see the plastic blocks!\" They went home and the plastic blocks were the best.",
+          " a big tree with lots of trees and flowers. She wanted to join them and see the birds in the trees.\n\n\"Look, Lily, there's a big cone! It is pretty!\" Lily said. \"Do you like it?\"\n\n\"Yes, Lily. It is pretty!\" Her mom said. \"You can have a cone too. Let's go find some.\"\n\nLily held her mom's hand and walked down the path. She looked at the cones and found a big hole. She felt happy.\n\n\"Wow, Lily, what are you doing?\"",
+          " a big dog and her mom said, \"Don't worry, Lily. The dog is nice and pretty. But don't touch my things. I will feed you with some oil.\"\n\nLily thought for a moment and said, \"OK, mom. We can take care of your things. But be careful. Maybe it's just food that's not for us.\"\n\nHer mom was happy and hugged her. She said, \"I love you, Lily. You are very smart and clever. Now, let's go have some oil to feed my dogs. But be careful,"
+        ],
+        "Tom was sad because": [
+          " he didn't know how to wash his mouth. He asked the bunny to dry his mouth, but he wouldn't be able to reach it. The bunny tried again and again and he saw that he was not so lucky anymore. The bunny went outside and gave his mouth a bath. He purred and had a lovely bath. When he finished washing his mouth, the bunny thanked the bunny for being his friend. From that day on, the bunny and the rabbit were the best of friends.",
+          " he had lost his hammer and mommy's camera. They had a big fight over the hammer and Mommy and Dad won the fight. They lost their hammer and Mommy and Dad and Max and Lily. They had to give the hammer back. The dad and Mia said goodbye and they were okay. They said goodbye and went home. They learned their lesson that hard work and hard work can make things better.",
+          " he wanted to eat her food. But he kept eating her food until he was very tired. \n\nSara wanted to pick up some of her food, but she couldn't find them. She asked her mom, \"Mom, can you help me get your food? Can you take them to the farm and put them away for a while?\" Her mom smiled and said, \"Yes, mom, I can give you some of your food.\" They took the food and took it to the farm. They ate until it was time to go home.\n\nAfter the rescue, Sara was"
+        ],
+        "One day, a big red ball": [
+          " hit a tree. He was scared and started to cry.\n\nHis friend, a new bird, came to see him. He saw a bird. The bird was very fearful. The bird said, \"What is that bird?\" The bird said, \"It's a bird. It can fly in the air and hurt your leg.\"\n\nThe bird took the ball from the ball and flew away. The ball flew away and made a big mess. The bird was very sad. The bird was happy that the ball was nice and gave him a hug.\n\nThe end.",
+          " was flying in the sky. The little girl was so excited, she asked the ball to fly high above the big red ball. The ball was so fast that it flew in the air and landed in the air. The little girl was so excited! She wanted to fly high above the big red ball and fly as high as she could. \n\nAt the end of the day, the little girl loved flying high above the big red ball. She flew far away and looked at the sky, smiling and having lots of fun. She flew higher up and higher, and felt the thrill of the",
+          " was out of sight. Tom and Lily ran to get it. They saw a big gray ball in the water. They wanted to pick it up.\n\n\"Look, Tom, that is very big,\" Lily said.\n\nTom and Lily ran to get the ball. They pulled it away from the red ball. They held it and took a deep breath. They ran to the pond and sat on the soft water. They watched as the ball rolled away.\n\n\"It was yucky!\" Tom said. \"It was not a yucky ball! It was a real big ball"
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too big for her to fly. \n\nShe flew through the forest and saw lots of wild animals. She flew around and around until it was time for her flight. \n\nBut then something bad happened. The little bird's wing started to scratch, so she had to go home. \n\nThe next day, the little bird couldn't fly, but she got sick and could not fly anymore. \n\nHer friends had a great time, so they went to her home to play. They all had a big picnic and the birds were so happy that the little",
+          " couldn't see the needle in the corner. He was scared, but then he remembered that it was his so-called special needle. From that day on, whenever something interesting happened, he remembered to try his luck and start planning for it.",
+          " it wanted to sail too. The little bird kept walking and looking at the trees. Eventually, the little bird was able to sail too.\n\nThe little bird was proud of himself and took the big cake. It was delicious and tasty. The little bird sang and ate it. After that, it said goodbye and went back to its home. The little bird was very happy and grateful for his accomplishment."
+        ]
+      }
+    }
+  },
+  "zero_shot_samples": {
+    "Once upon a time, there was a little dog named": " \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named \"The Dog.\" He was a little dog named",
+    "Lily and her mom went to the park. Lily saw": " the kids and said, 'I'm going to go to the park. I'm going to go to the park. I'm going to go to the park.'\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  }
+}

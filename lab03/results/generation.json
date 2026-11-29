@@ -1,0 +1,285 @@
+{
+  "val_loss": 1.7786214762577919,
+  "val_ppl": 5.921687602477331,
+  "ppl_word": 10.089298681763996,
+  "bpc": 0.6527061753301132,
+  "strategies": {
+    "greedy": {
+      "distinct1": 0.37410071942446044,
+      "distinct2": 0.7378640776699029,
+      "distinct3": 0.8894348894348895,
+      "rep4": 0.04274388402295379,
+      "copy8": 0.16753926701570682,
+      "words": 83.4,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play with his ball. One day, Max's owner took him to the park to play. Max was very excited to play with his ball.\n\nAt the park, Max saw a big tree. Max wanted to climb the tree, but he was too small. Max's owner said, \"Max, you can't climb the tree. It's too high.\" Max felt sad and went to play with his ball.\n\nMax's owner saw him and said, \"Max, you can climb the tree. But be careful, it's very high.\" Max climbed"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big slide and wanted to go on it. She asked her mom if she could go on the slide. Her mom said yes, but she had to be careful and not go too far.\n\nLily climbed up the ladder and sat on the slide. She looked down and saw a boy who was also playing with a ball. He was having fun, but he was also feeling lonely. He looked at Lily and said, \"Hi, I'm Lily. Do you want to play with me?\"\n\nLily looked at the boy and smiled. She said, \"Hi, I'm Ben"
+        ],
+        "Tom was sad because": [
+          " he loved his toy car. He wanted to play with it all day. He asked his mom for help.\n\n\"Mom, can you help me fix my toy car?\" Tom asked.\n\n\"Of course, Tom! Let's go to the store and buy some new toys,\" his mom said.\n\nTom and his mom went to the store and bought some new toys. They bought a toy car and a toy car. They played with the toy car and had fun. Tom was happy because he could fix his toy car."
+        ],
+        "One day, a big red ball": [
+          " came to the park. The ball was very happy. The ball wanted to play with the ball.\n\nThe ball saw a big, red ball. The ball wanted to play with the ball. The ball said, \"I will play with the ball!\" The ball was happy.\n\nThe ball and the ball played all day. They had fun. The ball was not sad anymore. The ball and the ball became good friends. They played together every day."
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too scared to fly. So, it flew away and the little bird was very sad.\n\nThe little bird saw a big tree and decided to climb it. It climbed up and up until it reached the top. The little bird was so happy and proud of itself. From that day on, the little bird and the little bird became good friends and they played together every day."
+        ]
+      }
+    },
+    "temp τ=0.7": {
+      "distinct1": 0.4021171918666188,
+      "distinct2": 0.7552485717266828,
+      "distinct3": 0.8890968702542441,
+      "rep4": 0.0483244930120674,
+      "copy8": 0.07908163265306123,
+      "words": 85.4,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play in the park and run around. One day, Max's owner took him to a faraway place. Max was a bit scared because he didn't want to leave his owner. \n\nBut Max didn't want to leave his owner, so he stayed in the faraway place. He ran and ran and ran until he was out of breath. Max was very happy to be home and his owner was happy to see him.",
+          " Max. Max was very happy because he had a big, red ball. One day, Max's owner took him to the park to play. Max was very happy and played with the ball all day long.\n\nAs Max was playing, he saw a little bird with a hurt wing. Max wanted to help the bird, so he took a sip of his wing. He felt better and said, \"Thank you, Max!\"\n\nAfter a while, Max got sick. His tummy hurt, and he was very sad. Max's owner, a kind man, saw Max and asked",
+          " Max. Max was very hungry and wanted to eat a snack. He went to the kitchen and found a small, juicy cookie. Max was so happy and ate the cookie.\n\nAfter eating the cookie, Max's owner gave him a plate of cookies. Max was so happy and ate the cookie all up. He felt full and happy. Max's owner gave him a big hug and a cookie for being such a good dog.\n\nAfter that, Max and his owner went for a walk. They saw a man with a long nose. The man said, \"I can eat this cookie"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big dog. The dog was brown and fluffy. Lily wanted to pet the dog, but her mom said no. The dog was small and cute. Lily was scared. She ran to the dog and said, \"Mom, the dog is scary. I want to pet him.\"\n\nHer mom said, \"Don't worry, Lily. The dog will be fine. He will make you feel better.\" She took Lily to the pet store. The dog was friendly and licked Lily's face. Lily smiled and said, \"Hi, dog. I'm Lily. I like your dog.",
+          " a big slide and wanted to try it. She said, \"Mommy, can I go first?\" Her mom said, \"Sure, but wait.\"\n\nLily climbed up the ladder and sat on the slide. She started to slide down. She was very happy. Suddenly, her mom called her and said, \"Lily, I'm so tired. Let's go home.\" Lily smiled and said, \"Okay, let's go home now.\" They went home and Lily fell asleep.",
+          " a big slide and wanted to go on it. She wanted to go on the slide, but her mom said no. Lily was sad and went high in the air. She got on the slide and started to slide.\n\n\"Wait, Lily, wait!\" her mom said. \"You are too far away, Lily. You can go on the slide.\"\n\nLily did not listen. She slid down the slide very fast. She felt a cold wind in her hair. She looked up and saw a big puddle of water. She thought it looked like fun.\n\n\""
+        ],
+        "Tom was sad because": [
+          " he wanted to play with his toy car. But his mom said, \"It's okay, Tom. We can play together.\" They played with the toy car together.\n\nIn the end, Tom and his mom played with the toy car. They had fun. Tom learned that it's good to be kind and share with others.",
+          " he missed the puppy and he wanted to play with it. The puppy was so soft and green. He missed the puppy too and just looked at Tommy with a happy smile.\n\nTommy decided to give the puppy a hug. He asked his owner if he could have a hug, and his owner said yes. He gave him a nice hug and said, \"Thank you so much for being so nice.\" Then he gave it a hug and the puppy licked his lips.\n\nTommy was so happy to have a new puppy that he hugged it tight. He knew he was very useful and",
+          " he had to carry a bandage. He asked his mom for help. His mom said, \"Tom, we need to go to the store and buy a bandage.\"\n\nTom did not want to go. He said, \"No, Mom, can we go to the store and buy a bandage for you?\" His mom said, \"Yes, we can go to the store and buy a bandage for you.\"\n\nTom went to the store and bought a bandage for the bandage. He was very happy because he had a new bandage that he put in an envelope. He went back to the"
+        ],
+        "One day, a big red ball": [
+          " came to the park. The ball wanted to play with the ball. The ball was very fast and ran to find a good place to play.\n\nThe ball saw a big tree. The ball wanted to play with the ball. So, the ball asked the big tree to climb the tree. The big tree said, \"Yes, let's play!\" They played with the ball and had lots of fun.\n\nAfter playing, the big red ball was very heavy. The big tree was sad. The ball was lost. The big red ball and the big red ball were not happy.",
+          " came to the yard. It could not bounce very high. The ball was sad.\n\nA little girl saw the ball and wanted to play too. She started to jump and play with it. The ball was very happy. It bounces high and low, and the little girl loved to bounce.\n\nThe ball bounced high and high. The little girl was not sad anymore. They played all day and had lots of fun. The ball was not sad anymore.",
+          " came to the park. The ball wanted to play with the ball. The ball was very fast.\n\nThe ball went to the park. The ball saw a big tree. The ball wanted to play. The ball went to the tree. It climbed the tree. The ball was happy.\n\nBut the ball was not a good ball. It did not know what to do. The ball saw the ball. The ball wanted to play. It jumped on the tree. The ball flew down. The ball was happy.\n\nThe ball played with the ball. The ball was not trick"
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too scared. It saw a big tree and thought it would be fun to fly up to the top. But the big tree was not very strong enough. The little bird was too small to fly up to the top.\n\nThe little bird tried to fly away, but it was too fast. The little bird was sad that its friend was not strong enough to fly high up. The little bird's friends tried to help the little bird, but they couldn't. The little bird was too small to fly up to the top of the tree. The little bird was sad that it couldn",
+          " it was too small and couldn't fly. It was too small.\n\nThe little bird was feeling sad and helpless. It asked its friends for help. Together they found a soft spot to rest.\n\nThe little bird was so happy! It used its wings to fly around. The little bird sang a happy song for the little bird.\n\nThe little bird was so happy that it had helped the little bird. It flew back to its nest, feeling happy and free.",
+          " it was scared. It flapped its wings and flew away, and the little bird was sad.\n\nThe bird had no friends to play with. The little bird had no friends. The little bird was sad. It missed its friends. It wished it had never seen again."
+        ]
+      }
+    },
+    "temp τ=1.0": {
+      "distinct1": 0.461052699532311,
+      "distinct2": 0.8586746294063367,
+      "distinct3": 0.9670717409340656,
+      "rep4": 0.014188123137640864,
+      "copy8": 0.05317460317460317,
+      "words": 91.0,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play in the big park all day long. He loved to run and explore. One day, Max found a small grill. He was so curious that he wanted to see what was inside.\n\nMax walked over to the grill and barked to the grill. \"Remember, Max! The grill is hot and you don't want to get in it.\"\n\nMax listened to the grill and followed the instructions. After a while, the grill got tired and it was enough to cool down. Max lay down on the",
+          " Max. Max was very happy because he had a pet cat named Mittens. One day, Max was feeling unhappy because he just looked lost. He ran and hid behind his soft blanket. Sammy knew he had to find an friend, but he listened to his owner.\n\nSuddenly, they heard thunder and the ground started to tremble. They ran to the forest, but it was too late. Max's owner came and took him away. Spot was very sad and scared.\n\nThe next day, a moral of Max learned his lesson. He learned that he should not take",
+          " Max. Max was very hungry, so he decided to go for a walk. The sun was shining and the birds were singing.\n\nMax saw a squirrel and decided to rest under a tree. He covered his ears and opened his mouth. It smelled so good! Max felt so happy to be with his owner.\n\nBe careful and feet, Max started to step around and feel the ground beneath him. He even squirrels. Max felt a cold wind on his back. Sometimes he stepped too close to the ground and got lost. He felt sad because he lost his mommy."
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big dog. It was red and brown and had a long tail. Lily thought the dog was friendly. She took the big dog home and gave it a treat. The dog wagged its tail and licked her face.\n\nLily and her mom visited the park too. They saw a boy who was sad. He asked Lily if she wanted to play with him. Lily said yes. The boy handed her the big dog. The boy was happy and let Lily play with him.\n\nThe boy and his mom had a fun day by the pond. They saw a trees, a sandbox",
+          " a butterfly and said, \"Look, Mommy! I want to catch it!\" Her mom smiled and said, \"That's great! You're a brave girl.\" Lily felt happy and proud of herself. \n\nLater that day, Lily and her mommy went to the park. Lily loved playing dress-up and running around in the park with her friends. She was not afraid of the pretty butterfly, but she couldn't stop down. \n\nAfter playing on the swings, Lily went to play with her friends. They were having so much fun together, but then Lily got tired again. She",
+          " a big slide and wanted to go on it. She wanted to go on it. She climbed up the ladder and slid down.\n\nShe felt a cold feeling in her spade. She wanted to slide, but she was afraid. She slipped and fell. She hurt her knee and started to cry.\n\nHer mom heard her and came to see what was wrong. She saw the black ladder and the red marks. She saw Anna very scared and asked her what happened.\n\n\"I saw a ladder and it was scary,\" Anna said.\n\n\"It's okay,"
+        ],
+        "Tom was sad because": [
+          " he wanted his little boat anymore. He went to his dad and asked for his little boat back. He went to his dad and said, \"Please hammer my boat!\"\n\nHis dad came up to Tom and said, \"No, littleDon't worry, Tom. You can keep your boat back. I'm mighty you can manage it.\"\n\nTom was happy and thanked his dad. He sailed his boat every day and imagined that one day he was mighty and strong.",
+          " he missed the puppy and he wanted to play with it. The puppy played with the puppy all day. He missed it too and just in the park.\n\nOne day, Tom saw his big brother crying. Tom wanted to help the puppy. He used his big arm to untangle the puppy and find the puppy. Tom was so happy to hear that. He said, \"Hello, puppy! I am Tom. I lost my puppy. See, you are lost too.\"\n\nTom wanted to help his puppy, so he used his big arm to untie the puppy.",
+          " his dad had to help him. He asked his dad for help and went to the police station. The police station was a lawyer who could come back to make sure the town was warm again. But Tom did not want to protect his dad because he was always helpful and helped him to help his dad.\n\nAfter a while, the police officer came back with a big bag of popcorn. Tom's dad was surprised but inside was very happy. He thanked the police officer for helping him and then they left the park. Tom put his annake back on the bench and"
+        ],
+        "One day, a big red ball": [
+          " lived in a little house. One day, the ball saw a 3 year old girl fly by. She went to her mom and said, \"Mom, can I fly with the ball too?\"\n\nHer mom replied, \"No, little girl. I need you to attach a big rock to your leg.\"\n\nThe little girl went to her mom and said, \"I want to help you.\" She attached the rock to her leg and tried to claw away from the tree. But the rock was too strong and it broke her leg.\n\nThe little girl's mommy",
+          " came to the yard and wanted to play. It rolled high and low, trying to stand high for the ball to hold. Lily was very good at racing and did not give up.\n\nAfter a while, the big red ball jumped off the branch and picked up the ball. The ball blinked and then came back to the yard. Lily's mom was not so happy. They played basketball together again, and it was a beautiful day.",
+          " came to the park. The ball wanted to play with the ball and went to the park. The boy had so much fun playing with the ball high in the air.\n\nThe boy pushed the ball very far. He was so happy. He threw the ball too. When the ball went back, the ball went away. The boy was sad, but he learned something important."
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too little.\n\nThen he saw a big boat. He asked the fly to help. The fly was too big forever. The little bird was still stuck in the boat.\n\nThe persistent bird flew the boat down to save the little bird. The others were thankful and the birdie saw how much she had helped them. They all worked together to build the little bird's nest.\n\nFrom that day on, the little bird knew that if you help, you need help others and help yourself, even a big accident can simply make you feel good inside. And with",
+          " first it was afraid and started to hop. It said, \"I can't fly. I believe I can do\". \n\nThe bird was determined and kept hoping it would get better. But then one day, it decided to try. It snapped and snapped, sprangling, and soon it was alive! The little bird was so happy, it flew high in the sky, then Then it flapped its wings again, higher and higher. \n\nThe little bird was so excited to find so many new places to explore. From then on, it knew it was time",
+          " it had to carry a lot of food inside. So, it kept on carrying the food and helped the bird fly high in the sky.\n\nWhen the bird was done, it used its wings to fly higher and higher until it was like a canbiggling. When the bird was in the tall tree, it had found a big, smooth leaf on the ground. The bird put the leaf in its mouth and they went swimming inside.\n\nThe bird flew high in the sky, enjoying the warmth of the sun. It wrote \"Goodbye, friend\" to the bird."
+        ]
+      }
+    },
+    "temp τ=1.5": {
+      "distinct1": 0.6278597897369833,
+      "distinct2": 0.9493376990989463,
+      "distinct3": 0.9885436796512027,
+      "rep4": 0.0,
+      "copy8": 0.000975609756097561,
+      "words": 75.33333333333333,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Fluffy. One hot morning, Fluffy's big Chheweb 3 wanted to stop me egg before crossing a loel job forever. He just hammered them off trying to losen up load up. \n\n'Wim painDon't I help you too track? Watch me help make mess.\" Fluffy skied over very went Jack's woom around and out at night knocking handed over loads without hamting help from the enormous boot cluties wouldn't do it on the frosting. P burned by her pond bottles. picnic trees near himself dropped",
+          " Max. Max was hungry and wanted to feel pretty. So, Spot jumped up into the green boxes. He started to eat and just kitchen. Tommy became greedy and R nowhere safer decided Sammy to eat. acorn dishic shocked the floor dips and filled the locks of making soup dressed. Max growlly in apology and he slept seriously about hard work. From that day on, Max recognized how harsh smelly foodbbies were fighting around him.",
+          " Sam. One was very hungry, so he did not search for cheese. His favorite food was green and had fall down.\n\nTo Max high in theu-oute touched while sniffingope. clown Bobo saw his hungry look rollow away and followed after the Leehip. He gignily walked sand until lovented a spoiled monster wrap on the fridge.\n\nMax started to laugh and runs all they went squirrel inside. trou hours a laman forgive Bobo and neveruggestured'sDaisy's hide-and nap dauarted an animal find him lost."
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a cat and little stopped frowning. Her mom offered her a po math book. Lily loved dinosaur.\n\nLily picked up the creative book and hammer and began adding the pencils around towards tenia. This style lot ofDon't I try corn too too? Watch this beeire mess she sticks and it cursed Jack on a flower tucked Finally, knocking handed it to Lily. They passed on a dark crystal boot song and came out while othersucealeHer blocks was true.",
+          " first thing before playing andoof. The first thing was high but Lily really liked it. green thing. He crevide and just grab. Tommy was at first, but then he saw Lily. \"Look, I managed push mine!\" he barked. \"Let's play again!\" Lily won, blinking and excitedly. They cheered as Lily twisted her wouldn head past Jack. It hopped away, then Then she and Tommy left the park. They had lots of fun running around the hung fit tie perfectly.",
+          " something strange on Teddy's home. It was small, she had stumbled on Teddy! Lily was scared and had fall down.\n\nMommy told Lily not to touch make thunder and touched Teddy to getope. She threw little too slower rollow after her and helped. When they peeked around in the house, they saw harshvent and sad feet poking Lily with eyes.\n\nLily's mommy smiled and said, they went squirrel inside. trou hours later and Teddy got thirsty and closed their eyes. \"Wllo, different birds,\" wrote \"g kisses\".\n\nBut Lily had"
+        ],
+        "Tom was sad because": [
+          " it broke his little wet anymore. He knew he wanted to celebrate another one. He flybbled and went to play the ho forever. He just had to pray. The end.",
+          " he tried to get helpr scarf back. He said, but no matter where Sue went. Sue felt unhappy too and just played. Tommy knew what would get R nowhere would matter his Sammy would felt like. Even Tom had a prideissue filled their lolly spirit. They dressed them up on and were apologized to Tom. They wouldn't always balloonsely.",
+          " Sam had made him squeak soapSorry and wipe his face on it while now it helped them up fall down. Tom decided to ask his mom where Sam make crayon beautiful before. \n\nope worked clown Bobo and Amy drew tall ro ham canhCan anyone. When they were honest andignily, sand until lovented a pro puts determination around eyes. Everyone said who army written a wish they wanted squirrel would think very hours for Fred until forgive him.\n\nSoon, Fred's family returned to pour out wrote cool pro kisses around him arms. JackThat"
+        ],
+        "One day, a big red ball": [
+          " lived by his house. The red ball loved to help the boat. People in fly by and try to push the red bucket forever. \n\nOne day, a little boy named Ben came up to Ben. Ben had a red wagon andDon't accept that. others can be a big jealous bee. mess up stick on the string very and Jack wanted to keep the yellow apples at night outside. Kay was scared, but urg helmet to stay bold song and make everyone feel bad.\n\nChe truester mom horse sleeved that the picnic trees were now weak",
+          " was shining in the tree. Uble up, there was a tail rolling around the green grass. He crevinned just grab it as yourself. Teddy hid it nowhere! A little gray mouse felt so acorn and decided to help pr Fin surf used his feet logether hard. They dressed the trunk between between them ever free and whispered goodbye. \n\nIn his pocket, Then he groanured how deep the knot appeared flexible harmless toy. Billy the eyes fit with perfectto beauty so Daddy could lift it safe each library than he knew it guessed true.",
+          " came to the popular square. The games were small, like the mattery animal could now become small. One fall down all the animals started forever high in the modern square. The town was small againope and they threw balls far! The roird upsetayed more."
+        ],
+        "The little bird wanted to fly, but": [
+          " it was nobody all.\n\n taking long and jumping with one 3 one big snarach before crossing him. No one forever found him just a surprise. Everyone roamed close hands around towards warned persistent spirit.\nYor soon painDon't give up, others attach a piece of beeire message stick skills over its place Jack had found carrying around him some furniture handed items from the kitchen road.\n\nThat bold song, O wouldn't do anything tricky he was true.",
+          " first tried volcanooof. The poor wing broke with their tails. The mixer climbed for a little accident. \n\nThe kitchen fix separate kinds of seeds and caw washed them. Everybody was very thankful for the help. \n\nSuddenly, the batter opened up. They dressed the mo sauce into pieces and brought it outside. They watched as the balloon flew away innding from Then water and it left them back to its normal size.",
+          " it believed him. He told games to other birds in the park, and the other birds helped them up so he could join together.\n\nThe bunny found make friends and listened while having fun behav clowns and treats! Eventually roamed away and high- knight himselfhip humblely in the forest, sand until loventing to go his mission. \n\nThe fo between the kiteance, they even squirrels called trou hours for Fred until the fog closed, unstuckiformated away from the power. He ann missed hunter who had appearedenry"
+        ]
+      }
+    },
+    "top-k k=10": {
+      "distinct1": 0.41851072414750945,
+      "distinct2": 0.8010794300285798,
+      "distinct3": 0.9427540065437782,
+      "rep4": 0.016341360892507394,
+      "copy8": 0.05324459234608985,
+      "words": 87.13333333333334,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play in the big park all day long. He loved to run and jump and slide. One day, Max found a shiny rock and decided to show it to his friends.\n\nMax's friend, a big dog named Sam, came to visit him. Sam saw the rock and wanted it for himself. He tried and tried to pull the rock from Max's hands, but Max's hands started to hurt. Max was very sad and didn't want to play anymore.\n\nMax's owner saw what happened and came to see what was wrong. She asked Max to",
+          " Max. Max was very happy because he had a pet cat named Mittens. One day, Max was feeling very hungry. He went to the kitchen and found some food. \n\nMax took his napkin to the kitchen and found some cheese. He ate it and felt much better. Max was happy to have found the cheese in his napkin. From that day on, Max loved to chew his food so much he wouldn't be hungry again.",
+          " Max. Max was very hungry, so he decided to go for a walk. The sun was shining and the birds were singing.\n\nMax saw a squirrel and decided to follow it. He walked and walked until he saw a tree with a branch. Max was so excited to see the squirrel and wanted to follow it.\n\nAs Max walked, he met a kind old man who asked him if he could lead the branch to the tree. Max was a bit scared, but the old man said, \"Don't be afraid Max, I'm friendly.\" Max felt happy to be with the"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big dog. It was red and brown and had a long tail. Lily thought the dog was friendly. She wanted to pet the dog.\n\nShe ran to the dog and hugged it. The dog licked her face. Lily smiled. They petted the dog too. They said, \"It's okay, Spot. It was very friendly.\"\n\nThen, they went back to the park and sat on a bench. The dog was brown and fluffy. Lily and her mom talked and laughed. They were happy.",
+          " a butterfly and said, \"Look, Mommy! I want to catch it!\" Her mom smiled and said, \"That's great! You're a brave girl.\" Lily felt happy and proud of herself. \n\nLater that day, Lily and her mommy went to the park. Lily loved playing with her friends and running around in the park. She was so happy to be in such a pretty park.",
+          " a big slide and wanted to go on it. She wanted to go on it. She climbed up the ladder and slid down.\n\nShe felt a cold feeling in her tummy. She stopped at the edge of the slide and reached out her arms. She was cold. She felt her toe and it was cold. She tried to reach for the ice, but she was too short. She was scared.\n\n\"Help, help, help, help!\" she shouted. \"I'm stuck!\" She held her arm tight in her arms. She felt a big hand on her arm."
+        ],
+        "Tom was sad because": [
+          " he wanted his toys. But he knew he could help the cat. He took the cat to his house and showed him the big tree. He climbed up and up. The cat saw Tom and smiled. He knew it was a good idea to make Tom happy. Tom and Tom played together all day. When the sun went down, it was time for Tom to go back to the park. The cat and Tom said goodbye and went home. Tom knew he would always help the cat and his mom with his toys.",
+          " he missed the puppy and he wanted to play with it. The puppy did not know what to do. He looked everywhere and he could not find any toy.\n\nBut then he saw his big brother, Max. Max was a big dog with long ears and a wagging tail. He saw Tom crying and asked him what was wrong. Tom told him about the puppy in the park. Max said he was sorry and gave Max a hug. They decided to take care of the puppy and play with it happily. They became best friends and played together in the park.",
+          " his dad had to help him. He asked his dad for help and his dad worked together to fix the car. He found some glue and put some glue back together. Tom was so happy to get the car fixed. \n\nTom was not sad anymore and he hugged his dad. From that day on, he always made sure to be careful with his tools whenever he played with them. They were both the best of friends."
+        ],
+        "One day, a big red ball": [
+          " came to the park. The red ball was very high. The red ball loved to fly high in the sky.\n\nOne day, the ball saw a big tree. The red ball wanted to fly up. The red ball did not like the red ball. The red ball said, \"I want to go up there!\"\n\nThe red ball wanted to go up and high in the air. So, the red ball went down and went up the tree. The red ball went up, up, up, up. The red ball went up and up. The ball went up, up",
+          " came to the yard and wanted to play. It rolled and rolled until it reached the ball. It jumped on the ball and went very high.\n\nThe ball was very good at playing with the ball. The ball bounced up and down. The ball was happy again.\n\nThe ball bounced back to Tim and said, \"Thank you for helping me catch the ball. It was fun to play with.\" Tim smiled and said, \"You're welcome, little ball. I will play with my ball again every day.\"",
+          " came to the park. The ball wanted to play with the ball and the dog wanted to play with them. The dog did not have a ball in its mouth.\n\nTom and the dog played with the ball. They threw it high in the air and waited for the ball to go to the other side. They did not know that a red ball could roll or catch. They were sad and angry.\n\nThen they saw a man near the park. He was walking on the path, looking for something to play with. Tom and the dog ran to the big red ball. They grabbed"
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too small.\n\nThen he saw a big tree. He decided to fly up and get it. He flew up and up until it was high in the tree. The little bird was so happy. \n\nBut then he started to feel dizzy. He realized he didn't want to fall. So, he asked the tree for help.\n\nThe tree told him to fly down the tree. The little bird said, \"Okay, I'll try.\" He was so dizzy, but he did it! The tree told him to be careful so he didn't fall. \n\n",
+          " it was too small and it could not. It was too small.\n\nThe little bird was feeling sad and tried to fly away, but it was too big. The little bird was sad. It didn't want to make the big bird sad. Then, a kind bird saw the little bird and the big bird. The bird said, \"Let's go together and fly high. They are happy to fly high and high.\"\n\nSo, the little bird and the bird flew higher and higher, until they could reach the big bird's nest. The little bird was so happy and thanked",
+          " it had to resist. It tried to fly away, but it kept on trying. It flapped its wings so high it couldn't fly. The little bird was very scared and tried to escape. But it was too late. The bird flew away, and the bird was free."
+        ]
+      }
+    },
+    "top-k k=50": {
+      "distinct1": 0.44702402524297885,
+      "distinct2": 0.8522190835726798,
+      "distinct3": 0.9642183314442564,
+      "rep4": 0.007196245796844401,
+      "copy8": 0.05656108597285068,
+      "words": 95.4,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play in the big park all day long. He loved to run and explore. One day, Max found a small rock that was very soft. He wanted to pick it up to show his owner, but he didn't know how to open it too. Max remembered what his owner said about it, and he was very curious about it.\n\nMax decided to try something new and open the rock without asking. He reached out his hand and touched the rock. It was so small and he was a little scared. But then, he remembered the rock that was magical to",
+          " Max. Max was very happy because he had a pet cat named Mittens. One day, Max was feeling unhappy because he just looked lost. He ran and hid behind his soft blanket.\n\nSuddenly, Max heard an angry voice calling out to him. \"Stop, Max! Don't be sorry, I can help you find your way home.\" Max looked and looked, but he could not find Mittens.\n\nJust then, a wise old owl perched on a nearby tree. \"I will carry you back your family,\" said Max, feeling sorry for the owl. \"I",
+          " Max. Max was very hungry, so he decided to go for a walk. The sun was shining and the birds were singing.\n\nMax saw a squirrel and decided to gather some food to get closer. He threw the squirrel down and started to play with it. But then, Max saw a big bone and thought it was a toy. He poked the bone away and got a little angry.\n\nMax was sad that he would not have any food and he tried to get his fruit back. But then, he had an idea. He found an apple tree and drew a funny hat"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big dog. It was red and brown and had a long tail. Lily thought the dog was friendly. She took the big dog home and gave it a treat. The dog wagged its tail and licked her face.\n\nLily and her mom smiled and said, \"You're a good dog. Let's go home and tell grandma about the big dog. Maybe Spot would like the big dog too.\"\n\nThey walked to the house and showed grandma the big dog. It wagged its tail and licked Lily's face. Lily was happy. She said, \"Thank you, Grandma. We",
+          " a butterfly and said, \"Look, Mommy! I want to catch it!\" Her mom smiled and said, \"That's great! You're a brave girl.\" Lily felt happy and proud of herself. \n\nLater that day, Lily and her mommy went to the park. Lily loved playing dress-up and running around in the park with her friends. She was not afraid of the pretty butterfly, but she couldn't stop down. \n\nAfter playing on the swings, Lily went to play with her friends. They were having so much fun together, but then Lily got tired again. She",
+          " a big slide and wanted to go on it. She wanted to go on it. She climbed up the ladder and slid down.\n\nShe felt a cold feeling in her fur. She pushed off the slide and threw her arms. She felt happy and brave. She reached the bottom and sat in the grass. She held her arms and spun. She felt the wind in her hair and the sun on her face.\n\nShe reached the top. She was cold and cold. She closed her eyes and saw a man with a long nose. The man smiled at her. He held his hand"
+        ],
+        "Tom was sad because": [
+          " he wanted his toys. But he knew he could help the cat. He took the cat to his house and showed him the big tree. He climbed up and up. The cat saw Tom and smiled. He knew it was a good idea to make Tom happy. Tom and Tom played together all day. When the sun went down, it was time for Tom to go back to the park. The cat and Tom said goodbye and went home. Tom knew he would always help the cat and his mom with his toys.",
+          " he missed the puppy and he wanted to play with it. The puppy played with the puppy all day. He missed it too and couldn't wait any more.\n\nBut then, Tom decided to give the puppy a surprise. He waited until it was ready and when Tom opened the sack, he saw the puppy inside. It was just a little baby puppy and was not in the sack. Tom was so happy he gave the puppy a big hug.\n\nFrom that day on, Tom and the puppy played together every day in the yard. They played with the puppy and became best friends.",
+          " his dad had to help him. He asked his dad for help and went to the police station. The police station was a nice man who told Tom he needed to make sure he did not be in the way of being hurt.\n\nTom gave his dad a big smile and said, \"Thank you! I love you, dad!\" He took his dad's hand and they walked home together.\n\nAt home, they went to the office. He was so happy that he had never been hurt. He held his dad's hand and knew that his dad was there to comfort him."
+        ],
+        "One day, a big red ball": [
+          " lived in a little house. One day, the ball saw a little girl named Lily. She was sad because she lost her job forever. Lily asked her mom, \"Can you help me find my job, Mom?\"\n\nHer mom said, \"Yes, Lily. Let's ask Mom for help.\" They looked everywhere, and they found the big red ball under a tree. Lily climbed the tree and got the ball down. The ball was very happy and said, \"Thank you, Lily! I love you.\"\n\nAfter they ate the ball, Lily and her family went to bed",
+          " came to the yard and wanted to play. It rolled high and low, trying to stand high for the ball to hold. Lily was very good at racing and did not give up.\n\nAfter a while, the big red ball jumped off the branch and picked up the ball. The ball hit the big red ball in the head and felt very scared. It shook and rolled away, and Lily was sad she couldn't play anymore.\n\nThe big red ball bounced high in the air and went back inside. Lily saw that Max was scared, so she ran to him and hugged him",
+          " came to the park. The ball wanted to play with the ball and went to the park. The boy had so much fun playing with the ball high in the air.\n\nThe boy pushed the ball very far. He was so happy. He threw the ball too. When the ball went back, the ball went away. The boy was sad, but he learned something important."
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too little.\n\nThen he saw a big boat. He asked the boat, \"Why don't we make a sound?\" The boat said, \"So we can decorate it with our special machine.\"\n\nThe boat smiled and said, \"Let's make a pretty house for all the ducks in the boat!\"\n\nSo they worked together to build the house out of the boat. When it was finished, the boat said, \"That was amazing! Let's make our house look like we were flying a real bird!\"\n\nThe little bird and the boat were very happy",
+          " first it was afraid and started to hop. It said, \"I can't fly. I believe I can do\". \n\nThe bird was determined and kept hoping it would get better. But then one day, it decided to try. It hopped and jumped, trying to fly. The little bird held on to the bird with its strong arms. The bird was so excited! It hopped and hopped until it couldn't stop. Then it saw something amazing- the bird had just been singing. \n\nThe little bird smiled and thanked the bird. From then on, the little bird and the",
+          " it had to resist. It tried to fly away, but it kept on trying. It flapped its wings so high it couldn't fly forever.\n\nSuddenly, a beautiful rainbow appeared in the sky. It was beautiful and it was like a magical fairy. She flew high up into the sky, and flew away until it found a beautiful, beautiful flower.\n\nThe little bird smiled as it flew higher and higher, until it was out of sight. It flew back to the village, dreaming of all shapes and fun it had.\n\nThe little bird flew back to its home,"
+        ]
+      }
+    },
+    "top-p p=0.9": {
+      "distinct1": 0.41714507859321953,
+      "distinct2": 0.8125732386933135,
+      "distinct3": 0.9506432529599748,
+      "rep4": 0.014680051265594839,
+      "copy8": 0.03640776699029126,
+      "words": 89.4,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play in the big park with his friends. One day, Max's owner told him to be good and polite. Max was curious and wanted to learn more about Lily.\n\nMax went to the park and started to play. He threw a ball to Max and Lily went back. Max tried to kick the ball very far, but it was too late. Lily had to go home, but Max was very sad.\n\nThat night, Lily and her friends told Max that she had a bad day. They would never play near the park again. Max was sad to",
+          " Max. Max was very happy because he had a pet cat named Mittens. One day, Max was feeling lazy and didn't want to sleep. So, Max decided to take Mittens to the park. \n\nWhen Max arrived, he saw a little girl playing with a toy, but Max didn't want to play with it. So, he let her play with the toy instead. \n\nMax had a brilliant idea and offered to take her to the park. The little girl was so happy and started to play with Max. They played together for hours, but then they got tired and went home",
+          " Max. Max was very hungry, so he decided to go for a walk. The sun was shining and the birds were singing.\n\nMax saw a squirrel and decided to gather some food for the squirrel. He threw the squirrel down and ate it. Suddenly, the squirrel started to bark and Max ran away.\n\nAfter a while, Max stopped barking and ran back home. But the squirrel was gone. Max was happy to find something to eat, but he knew he should always ask for help."
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big dog. The dog was scary. Lily wanted to talk to the dog.\n\nShe walked to the dog and said, \"Hello, doggy. What's your name?\"\n\nThe dog barked and licked Lily's hand. It was happy to have new friends.\n\n\"It's okay, Lily. I was very friendly. But next time, please stay with us,\" the dog said.\n\n\"Goodbye, doggy. Have fun too,\" Lily said.\n\nThe dog barked and licked Lily's face.\n\nLily smiled and waved back.",
+          " a butterfly and said, \"Look, Mommy! I want to catch it!\" Her mom smiled and said, \"That's great, Lily. Let's watch it.\" \n\nLily and her mom watched the butterfly and it flew away. Lily was happy that she caught a pretty flower. She said, \"Mommy, can we catch it?\" Her mom said, \"Of course, let's look at it again tomorrow.\" And they continued to watch the butterfly fly away.",
+          " a big slide and wanted to go on it. She wanted to go on the slide, but her mom said no. Lily was sad and went on the slide.\n\nLily saw a boy in the sandbox. He looked sad and lonely. She went to him and said, \"Hi, I am Lily. I like your slide and the sandbox. Do you want to join me?\" The boy said, \"Sure, I want to play. I have a ball and a flute. I like your guitar and my guitar. You can play with me.\"\n\nLily and the boy played together"
+        ],
+        "Tom was sad because": [
+          " he wanted his little boat. He cried and called all the other boats. All the boats were sorry.\n\nTom felt bad for his mom. He wanted to help. He saw a big boat on the road. The boat was big and heavy. The boats saw Tom and said, \"I want to travel, dad!\"\n\nTom went to the boat. He told the other boats to go to the pond. The boats stopped and looked at Tom. They were happy and they all started swimming. They were friends.",
+          " he missed the puppy and he wanted to play with it. The puppy played with the puppy all day. He missed it too and couldn't wait to play with it again.\n\nOne day, Tom went outside and saw the puppy. The puppy was playing in the mud, and it ran towards Tom. Tom was surprised to see the puppy and started to laugh. The puppy was happy to have new friends and he wagged his tail.\n\nFrom that day on, Tom and the puppy played together all the time. They had lots of fun. Tom never forgot the time he had and the",
+          " his dad had to help him. He asked his dad for help and went to the police station. The police station was a nice man who told Tom he needed to make sure he did not be in the way of being hurt.\n\nTom gave his dad a big smile and said, \"Thank you! I love you, dad!\" He took his dad's hand and they walked home together.\n\nAt home, Tom went to bed. He dreamed about the big park and the police station. He was so happy and grateful for his dad. He couldn't wait to tell his dad about"
+        ],
+        "One day, a big red ball": [
+          " came to the park. The red ball was very high. The red ball loved to fly high in the sky.\n\nOne day, the red ball wanted to fly high in the sky. The red ball tried to go down, but he was too little. He called out, \"Help, help!\"\n\nA little girl saw the red ball on the ground. She asked the red ball, \"Can you help me get down?\" The red ball said, \"Yes, I can help you.\" They were together.\n\nThe little red ball was happy. He said, \"Thank",
+          " came to the yard. It could not play all day. The ball was sad because it could not find its home.\n\nThe big red ball saw a big tree with a long rope hanging from a tree. The big red ball wanted to see the rope again. So, it ran towards the tree and climbed up to the tree.\n\nThe big red ball was very happy. It had a new friend and it was happy too. The big red ball and the big red ball played all day long. They became best friends.",
+          " came to the park. The ball wanted to play with the ball. The ball was very fast.\n\nThe ball had to roll down a high hill. The ball had to give up to the big red ball. The ball was sad. It could not roll down the high hill. The big red ball was sad.\n\nThe big red ball did not have a home. The big red ball lived on a far side. The big red ball and the big red ball were happy. They played with the ball all day."
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too small.\n\nThen, a brave child saw the bird and asked, \"Can I help you fly?\" The bird was so happy and said, \"Yes, please!\"\n\nThe young child carefully took the bird's help. It flew away, happy to be free. The bird felt so proud that it could help its friend.\n\nThe bird told the other birds about the amazing thing that day, the two friends would play together in the garden and make a new friend. They all were so happy.",
+          " it was too small and it could not. It was too small.\n\nThe little bird was feeling sad and helpless. It asked its friends for help. Together they found a soft spot to rest in the forest.\n\nThe little bird was so happy and free. It started to fly, and the bird sang a happy song. It felt so free and mighty! \n\nFinally, the little bird's friends came to the forest. They all sang and danced and had fun. They laughed and smiled until the sun went down. \n\nWhen it was time to go, they all said",
+          " it had to carry a lot of food inside. So, it kept on carrying the food and helped the bird fly high in the sky.\n\nWhen the bird was done, it used its wings to fly higher and higher until it was like a canbiggling. The little bird was so proud of itself. \n\nThe little bird knew that if you ever sigh and focus, it can fly!"
+        ]
+      }
+    },
+    "top-p p=0.5": {
+      "distinct1": 0.3661658766503308,
+      "distinct2": 0.7176903624272045,
+      "distinct3": 0.8558230387498681,
+      "rep4": 0.08911137752373173,
+      "copy8": 0.18373493975903615,
+      "words": 95.53333333333333,
+      "texts": {
+        "Once upon a time, there was a little dog named": [
+          " Max. Max loved to play with his toys and run around outside. One day, Max's owner took him to the park to play. Max was so excited to play on the swings and slide.\n\nAs Max was playing, he saw a little bird that was hurt. Max's owner took him to the vet, but the vet said he needed to rest and drink some water. Max was sad because he didn't want to go to the vet.\n\nMax's owner saw him and asked him what was wrong. Max told his owner about the bird and how he felt",
+          " Max. Max loved to play with his ball. One day, Max's owner took him to the park to play. Max saw a big tree and wanted to climb it.\n\nMax ran to the tree and climbed up. He climbed up and sat on the top. Max saw a big tree and thought it would be fun to climb it. But then, Max saw a big tree and thought it would be fun to climb it.\n\nMax climbed the tree and saw a small bird. The bird was scared and ran away. Max was sad and didn't know what to do. He",
+          " Max. Max loved to play outside and run around. One day, Max's owner took him to the park to play. Max was so happy!\n\nAt the park, Max saw a big slide. He wanted to go down it, but his owner said no. Max was sad and started to cry. His owner tried to cheer him up, but he was too small.\n\nMax's owner noticed that Max was sad and asked him what was wrong. Max told his owner about the big slide. His owner said he could go down the slide if he wanted to go down the slide"
+        ],
+        "Lily and her mom went to the park. Lily saw": [
+          " a big slide and wanted to go on it. She asked her mom if she could go on the slide. Her mom said yes, but she had to be careful.\n\nLily ran to the slide and climbed up the ladder. She sat on the slide and started to slide. She felt happy and free. She felt like she was on the first time.\n\nBut then, she saw a big dog. The dog was barking and growling. Lily was scared and ran to her mom. Her mom hugged her and said, \"Don't worry, Lily. The dog is not mean",
+          " a big slide and wanted to go on it. She asked her mom if she could go on the slide. Her mom said yes, but she had to be careful.\n\nLily climbed up the ladder and slid down. She felt the wind in her hair and the sun on her face. She felt happy and free. She felt like she was flying.\n\nBut then, something bad happened. Lily slid too fast and hit her head. She started to cry. She felt dizzy and hurt. She looked at her head and saw blood. She felt sorry for her.\n\nShe",
+          " a big slide and wanted to go on it. She asked her mom if she could go on the slide. Her mom said yes, but she had to be careful.\n\nLily went to the slide and sat on the slide. She felt happy and excited. She felt the wind in her hair and the sun on her face. She felt the wind in her hair and the sun on her face. She laughed and smiled.\n\nThen, she saw a boy who was sad. He had a big bag of toys and he was crying. He looked sad and lonely. Lily felt sorry for"
+        ],
+        "Tom was sad because": [
+          " he wanted to make his mom happy. He wanted to make her happy. He thought and thought about what to do. He had an idea. He said, \"Let's make a card for our mom. She will make a card for us.\"\n\nTom and Lily worked together to make a card for their mom. They used some glue and tape to make it pretty. They put it on the card. They said, \"Thank you, mom. We love you.\"\n\nMom smiled and said, \"You're welcome, Tom and Lily. I love you too. Now, let",
+          " he wanted to play with his toys. He asked his mom for help. His mom said, \"I recommend you help me fix the toy. It will be fun.\"\n\nTom went to the toy store and found a toy car. He put it in the toy car and played with it. He pretended to drive the car around the room. He pretended to be a driver and a car. He had fun with his new toy car.\n\nBut then, he heard a loud noise. He turned around and saw his toy car. It was a big, red truck.",
+          " he had a big truck. He wanted to play with his truck, but he could not find it. He looked in the yard, in the yard, and in the yard. He looked in the yard, in the yard, and in the yard. He looked in the yard, in the yard, and in the yard. He looked in the yard, in the yard, and in the yard. He saw a big, scary dog. The dog was barking and growling. Tom was scared. He did not know what to do.\n\nHe ran to his mom and dad, who"
+        ],
+        "One day, a big red ball": [
+          " came to the park. The ball wanted to play with the ball. The ball was very fast.\n\nThe ball wanted to play with the ball. So, it started to roll. The ball went up and down the hill. The ball was very happy. It rolled and rolled, and the ball went very high.\n\nAs the ball rolled, it saw a big tree. The tree had a sign that said \"Do not roll down the tree.\" The ball wanted to roll down the tree. So, the ball rolled and rolled, and it rolled. The ball rolled and rolled until",
+          " came to the park. The ball was red and yellow. The ball wanted to play with the ball. The ball was very happy.\n\nThe ball played with the ball all day. The ball went to the park. The ball saw a big, red ball. The ball wanted to play with the ball. The ball was very happy.\n\nThe ball and the ball played all day. They ran and jumped all day. The ball was very good. The ball and the ball became best friends. They played together every day.",
+          " came to the park. The ball wanted to play with the ball. The ball was very fast.\n\nThe ball went to the park. The ball saw a big tree. The tree had a long neck. The ball wanted to play with the ball. The ball was very good.\n\nThe ball went to the tree. The tree said, \"I will show you the ball.\" The ball did not want to show the ball. The ball was sad.\n\nThe ball did not know what to do. The ball did not want to play with the ball. The ball was very"
+        ],
+        "The little bird wanted to fly, but": [
+          " it was too small. It asked a big bird to help. The bird said, \"I can help you fly.\" The bird flew up to the bird and helped the bird fly. The bird was very happy and flew away.\n\nThe little bird and the bird became good friends. They played together every day. The bird and the bird were best friends. They would fly and play together every day. And they lived happily ever after.",
+          " it was too small. It wanted to find a way to fly.\n\nThe little bird flew and flew until it found a big, cozy spot in the grass. The little bird was so happy! It flew around and around, looking for a place to rest.\n\nThe little bird saw a big tree with lots of leaves. The little bird wanted to rest in the tree. So, it started to sing a song. The little bird was so happy to see the bird sing.\n\nThe little bird sang a song and the leaves danced. The little bird felt so happy and cozy",
+          " it was too scared to fly. It started to hop around and around, trying to fly away.\n\nThe little bird kept hopping and hopping until it reached a big tree. The little bird was so excited! It looked around and saw a beautiful, bright yellow bird.\n\nThe little bird hopped around the tree and said, \"Hello, little bird! What are you doing here?\"\n\nThe bird replied, \"I'm looking for some food. I'm so hungry and I'm so hungry.\"\n\nThe little bird smiled and said, \"Well, I can help you."
+        ]
+      }
+    }
+  },
+  "reference": {
+    "distinct1": 0.48605629418873686,
+    "distinct2": 0.8693547597962279,
+    "distinct3": 0.9590062615887733,
+    "rep4": 0.0036528059499661937,
+    "copy8": 0.10702846437420681
+  }
+}

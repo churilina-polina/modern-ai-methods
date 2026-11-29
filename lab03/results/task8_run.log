@@ -1,0 +1,63 @@
+W1129 14:48:28.257000 83220 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6433.63it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1039 > 1024). Running this sequence through the model will result in indexing errors
+Предобученная модель distilgpt2: 81,912,576 параметров, словарь 50257, устройство mps (arm64)
+Токенизация GPT-2: train 11,061,380 токенов, val 433,039 (4.04 символа на токен), 25 с
+
+До дообучения (zero-shot): val loss 3.070, PPL на токен 21.54, на слово 48.71, бит/символ 1.097
+    пример (greedy):  "The Dog." He was a little dog named "The Dog." He was a little dog named "The Dog." He was a little dog named "The Dog." He was a little dog named "The Dog." He was a little dog named "The Dog." He 
+
+Дообучение: 1 эпоха, 2690 шагов, батч 16 x 256 токенов, AdamW lr 5e-05, разогрев 100 + косинус, weight decay 0.01, bf16
+    шаг     0/2690  loss 3.190  12 с
+    шаг   100/2690  loss 2.463  754 с
+    шаг   200/2690  loss 2.326  1148 с
+    шаг   300/2690  loss 2.164  1273 с
+    шаг   400/2690  loss 2.271  1465 с
+    шаг   500/2690  loss 2.252  1680 с
+    шаг   600/2690  loss 2.192  1981 с
+    шаг   700/2690  loss 2.205  2091 с
+    шаг   800/2690  loss 2.111  2204 с
+    шаг   900/2690  loss 2.182  2489 с
+    шаг  1000/2690  loss 2.178  2846 с
+    шаг  1100/2690  loss 2.120  3123 с
+    шаг  1200/2690  loss 2.039  3293 с
+    шаг  1300/2690  loss 2.132  3826 с
+    шаг  1400/2690  loss 2.046  4420 с
+    шаг  1500/2690  loss 2.091  4490 с
+    шаг  1600/2690  loss 2.048  4593 с
+    шаг  1700/2690  loss 2.074  4702 с
+    шаг  1800/2690  loss 2.088  5182 с
+    шаг  1900/2690  loss 2.000  5778 с
+    шаг  2000/2690  loss 1.926  6404 с
+    шаг  2100/2690  loss 1.894  6572 с
+    шаг  2200/2690  loss 2.003  6697 с
+    шаг  2300/2690  loss 2.080  6844 с
+    шаг  2400/2690  loss 2.046  7046 с
+    шаг  2500/2690  loss 2.042  7146 с
+    шаг  2600/2690  loss 1.987  7256 с
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.12s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.12s/it]
+
+После дообучения: val loss 1.930, PPL на токен 6.89, на слово 11.50, бит/символ 0.690
+Время дообучения 123.5 мин, память GPU ~11850 МБ, размер весов 316 МБ
+
+Показатель                         |             С нуля |        distilgpt2 + FT
+--------------------------------------------------------------------------------
+Параметров                         |         12,318,720 |             81,912,576
+Словарь                            |   4 096 (свой BPE) |     50,257 (GPT-2 BPE)
+Эпох / шагов                       |          8 / 11040 |               1 / 2690
+Время обучения, мин                |              534.4 |                  123.5
+PPL на токен (свой токенизатор)    |               5.92 |                   6.89
+PPL на слово                       |              10.09 |                  11.50
+Бит на символ                      |              0.653 |                  0.690
+distinct-2 (top-p 0.9)             |              0.813 |                  0.849
+Повторы 4-грамм (greedy)           |              0.043 |                  0.334
+Копирование 8-грамм (top-p 0.9)    |              0.036 |                  0.024
+(PPL на слово distilgpt2 без дообучения: 48.71)
+
+Промпт: «Once upon a time, there was a little dog named» (top-p 0.9, первый запуск)
+  [с нуля]      Max. Max loved to play in the big park with his friends. One day, Max's owner told him to be good and polite. Max was curious and wanted to learn more about Lily.  Max went to the park and started to play. He threw a ball to Max and Lily went back. Max tried to kick the ball very far, but it was too late. Lily had to go home, but Max was very sad.  That night, Lily and her friends told Max that she had a bad day. They would never play near the park again. Max was sad to
+  [distilgpt2]  Max. Max was very scared and didn't like to bark at anyone. One day, Max decided to take a bath and drank a lot of water.   Max was very curious and began to read. Suddenly, his mom came into the bath and said, "Max, why not let me be naughty and tell your stories and have fun?"   Max was very happy and didn't want to give in. His mom said, "Max, let's go to the bathroom and wash our hands!"   Max felt scared and went back to the bath to tell his mom
+
+Промпт: «Lily and her mom went to the park. Lily saw» (top-p 0.9, первый запуск)
+  [с нуля]      a big dog. The dog was scary. Lily wanted to talk to the dog.  She walked to the dog and said, "Hello, doggy. What's your name?"  The dog barked and licked Lily's hand. It was happy to have new friends.  "It's okay, Lily. I was very friendly. But next time, please stay with us," the dog said.  "Goodbye, doggy. Have fun too," Lily said.  The dog barked and licked Lily's face.  Lily smiled and waved back.
+  [distilgpt2]  a big slide with big blocks and was excited. She asked her mom, "Can I have one?" Her mom said, "Sure, sweetie. I can make a big slide with some plastic blocks."  Lily and her mom went to the park with a big box of plastic blocks. Lily thought for a moment. She thought for a moment and then said, "Let's go to the park together and see the plastic blocks!" They went home and the plastic blocks were the best.

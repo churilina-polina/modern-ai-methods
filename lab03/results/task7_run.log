@@ -1,0 +1,43 @@
+[high_lr] обучение: python task4_train.py --run high_lr --lr 1e-2 --min-lr 1e-2 --warmup 1 --max-steps 600 --epochs 1 --log-every 10
+[no_mask] обучение: python task4_train.py --run no_mask --no-causal --max-steps 600 --epochs 1 --log-every 10
+[overfit] обучение: python task4_train.py --run overfit --train-frac 0.01 --dropout 0 --weight-decay 0 --epochs 40 --warmup 50 --log-every 10
+
+1) Большая скорость обучения (lr=1e-2, без разогрева), первые 600 шагов:
+    шаг   0: loss 8.349  |grad|   6.55    | основной: loss 8.349
+    шаг  60: loss 5.712  |grad|   0.37
+    шаг 120: loss 5.410  |grad|   0.71
+    шаг 180: loss 5.257  |grad|   1.70
+    шаг 240: loss 5.191  |grad|   2.17
+    шаг 300: loss 5.265  |grad|   3.52    | основной: loss 3.647
+    шаг 360: loss 5.221  |grad|   3.80
+    шаг 420: loss 5.400  |grad|   4.52
+    шаг 480: loss 5.407  |grad|  34.69
+    шаг 540: loss 5.411  |grad|  23.16
+    итог: val loss 5.474 против 3.020 (train loss основной модели на шаге 600)
+
+2) Без маски причинности (600 шагов):
+    train loss на шаге 600: 0.020 (у модели с маской 3.020)
+    val loss (тоже с «подглядыванием»): 0.018
+    генерация (greedy): «Once upon a time, there was a little dog named a a dog named a time, there was a dog a dog dog time there was named a dog, there named a dog named a there a dog, there,, there a a a dog was»
+
+3) Переобучение на 1 % данных (без dropout и weight decay):
+    эпоха  1: train 7.466  val 6.752
+    эпоха  5: train 4.264  val 4.340
+    эпоха 10: train 3.490  val 4.018
+    эпоха 16: train 2.750  val 3.895
+    эпоха 20: train 2.239  val 4.003
+    эпоха 30: train 1.161  val 4.576
+    эпоха 40: train 0.659  val 4.986
+    минимум val loss 3.895 на эпохе 16, к эпохе 40: train 0.659, val 4.986
+
+4) Зацикливание при жадном декодировании:
+    доля повторяющихся 4-грамм: greedy 0.043, top-p 0.9 0.015, реальные тексты 0.004
+
+5) Копирование фрагментов обучающей выборки (доля 8-грамм, найденных в train):
+    greedy       0.168
+    temp τ=0.7   0.079
+    top-p p=0.9  0.036
+    temp τ=1.5   0.001
+    реальные тексты из val: 0.107
+
+График сохранён в results/problems.png

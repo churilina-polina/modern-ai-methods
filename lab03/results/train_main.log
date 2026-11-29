@@ -1,0 +1,261 @@
+Запуск «main». Гиперпараметры:
+    Параметров модели              12,318,720
+    Блоков / голов / размерность   6 / 6 / 384
+    Окно контекста                 256
+    Размер словаря                 4096
+    Размер батча                   32
+    Токенов за шаг                 8192
+    Эпох                           8
+    Шагов за эпоху                 1380
+    Всего шагов                    11040
+    Оптимизатор                    AdamW (betas 0.9, 0.95)
+    Скорость обучения              0.001 -> 0.0001
+    Расписание                     линейный разогрев 300 шагов + косинус
+    Weight decay                   0.1
+    Dropout                        0.1
+    Ограничение нормы градиента    1.0
+    Точность вычислений            bfloat16 (autocast), валидация в float32
+    Маска причинности              да
+    Устройство                     mps (arm)
+    PyTorch                        2.15.0
+
+Эпоха 0 (до обучения): val loss 8.351, ppl 4233.9
+    шаг     0/11040  loss 8.349  lr 3.33e-06  |grad| 6.55  0 с
+    шаг    50/11040  loss 5.782  lr 1.70e-04  |grad| 1.31  16 с
+    шаг   100/11040  loss 4.558  lr 3.37e-04  |grad| 0.89  32 с
+    шаг   150/11040  loss 4.168  lr 5.03e-04  |grad| 0.84  48 с
+    шаг   200/11040  loss 3.967  lr 6.70e-04  |grad| 0.78  67 с
+    шаг   250/11040  loss 3.762  lr 8.37e-04  |grad| 0.82  86 с
+    шаг   300/11040  loss 3.647  lr 1.00e-03  |grad| 0.70  106 с
+    шаг   350/11040  loss 3.398  lr 1.00e-03  |grad| 0.81  124 с
+    шаг   400/11040  loss 3.286  lr 1.00e-03  |grad| 0.73  141 с
+    шаг   450/11040  loss 3.196  lr 1.00e-03  |grad| 0.73  160 с
+    шаг   500/11040  loss 3.118  lr 9.99e-04  |grad| 0.74  181 с
+    шаг   550/11040  loss 3.104  lr 9.99e-04  |grad| 0.73  200 с
+    шаг   600/11040  loss 3.020  lr 9.98e-04  |grad| 0.69  220 с
+    шаг   650/11040  loss 2.905  lr 9.98e-04  |grad| 0.69  238 с
+    шаг   700/11040  loss 2.782  lr 9.97e-04  |grad| 0.66  256 с
+    шаг   750/11040  loss 2.811  lr 9.96e-04  |grad| 0.67  275 с
+    шаг   800/11040  loss 2.818  lr 9.95e-04  |grad| 0.65  302 с
+    шаг   850/11040  loss 2.763  lr 9.94e-04  |grad| 0.68  342 с
+    шаг   900/11040  loss 2.709  lr 9.93e-04  |grad| 0.66  363 с
+    шаг   950/11040  loss 2.741  lr 9.92e-04  |grad| 0.65  381 с
+    шаг  1000/11040  loss 2.648  lr 9.91e-04  |grad| 0.62  399 с
+    шаг  1050/11040  loss 2.562  lr 9.89e-04  |grad| 0.65  417 с
+    шаг  1100/11040  loss 2.594  lr 9.88e-04  |grad| 0.61  436 с
+    шаг  1150/11040  loss 2.573  lr 9.86e-04  |grad| 0.66  454 с
+    шаг  1200/11040  loss 2.557  lr 9.84e-04  |grad| 0.64  473 с
+    шаг  1250/11040  loss 2.540  lr 9.83e-04  |grad| 0.64  494 с
+    шаг  1300/11040  loss 2.524  lr 9.81e-04  |grad| 0.66  516 с
+    шаг  1350/11040  loss 2.536  lr 9.79e-04  |grad| 0.69  534 с
+Эпоха 1: train loss 3.231, val loss 2.403, val ppl 11.06, время 9.4 мин
+    Once upon a time, there was a little dog named Max. Max loved to play outside in the park. One day, Max's mom told him to clean up the mud. Max didn't want to clean up the mud.  Max's mom said, "Max, 
+    шаг  1400/11040  loss 2.499  lr 9.77e-04  |grad| 0.59  571 с
+    шаг  1450/11040  loss 2.389  lr 9.75e-04  |grad| 0.64  588 с
+    шаг  1500/11040  loss 2.378  lr 9.73e-04  |grad| 0.60  606 с
+    шаг  1550/11040  loss 2.352  lr 9.70e-04  |grad| 0.64  625 с
+    шаг  1600/11040  loss 2.480  lr 9.68e-04  |grad| 0.64  644 с
+    шаг  1650/11040  loss 2.380  lr 9.65e-04  |grad| 0.65  662 с
+    шаг  1700/11040  loss 2.464  lr 9.63e-04  |grad| 0.64  681 с
+    шаг  1750/11040  loss 2.386  lr 9.60e-04  |grad| 0.60  700 с
+    шаг  1800/11040  loss 2.395  lr 9.57e-04  |grad| 0.62  718 с
+    шаг  1850/11040  loss 2.439  lr 9.55e-04  |grad| 0.59  736 с
+    шаг  1900/11040  loss 2.379  lr 9.52e-04  |grad| 0.57  755 с
+    шаг  1950/11040  loss 2.331  lr 9.49e-04  |grad| 0.60  773 с
+    шаг  2000/11040  loss 2.294  lr 9.45e-04  |grad| 0.57  790 с
+    шаг  2050/11040  loss 2.255  lr 9.42e-04  |grad| 0.56  808 с
+    шаг  2100/11040  loss 2.356  lr 9.39e-04  |grad| 0.61  827 с
+    шаг  2150/11040  loss 2.359  lr 9.36e-04  |grad| 0.56  846 с
+    шаг  2200/11040  loss 2.335  lr 9.32e-04  |grad| 0.58  862 с
+    шаг  2250/11040  loss 2.278  lr 9.29e-04  |grad| 0.60  879 с
+    шаг  2300/11040  loss 2.306  lr 9.25e-04  |grad| 0.57  896 с
+    шаг  2350/11040  loss 2.387  lr 9.21e-04  |grad| 0.58  914 с
+    шаг  2400/11040  loss 2.370  lr 9.18e-04  |grad| 0.56  931 с
+    шаг  2450/11040  loss 2.351  lr 9.14e-04  |grad| 0.60  950 с
+    шаг  2500/11040  loss 2.260  lr 9.10e-04  |grad| 0.58  969 с
+    шаг  2550/11040  loss 2.243  lr 9.06e-04  |grad| 0.57  990 с
+    шаг  2600/11040  loss 2.225  lr 9.02e-04  |grad| 0.59  1009 с
+    шаг  2650/11040  loss 2.236  lr 8.98e-04  |grad| 0.54  1028 с
+    шаг  2700/11040  loss 2.251  lr 8.94e-04  |grad| 0.55  1047 с
+    шаг  2750/11040  loss 2.254  lr 8.89e-04  |grad| 0.55  1066 с
+Эпоха 2: train loss 2.320, val loss 2.141, val ppl 8.51, время 8.7 мин
+    Once upon a time, there was a little dog named Max. Max loved to play outside in the park. One day, Max saw a big, scary dog. The dog was barking and barking. Max was scared and ran away.  Max's owner
+    шаг  2800/11040  loss 2.079  lr 8.85e-04  |grad| 0.54  1101 с
+    шаг  2850/11040  loss 2.218  lr 8.81e-04  |grad| 0.55  1121 с
+    шаг  2900/11040  loss 2.150  lr 8.76e-04  |grad| 0.55  1143 с
+    шаг  2950/11040  loss 2.256  lr 8.71e-04  |grad| 0.55  1165 с
+    шаг  3000/11040  loss 2.138  lr 8.67e-04  |grad| 0.54  1185 с
+    шаг  3050/11040  loss 2.240  lr 8.62e-04  |grad| 0.55  1206 с
+    шаг  3100/11040  loss 2.189  lr 8.57e-04  |grad| 0.54  1225 с
+    шаг  3150/11040  loss 2.112  lr 8.52e-04  |grad| 0.57  1246 с
+    шаг  3200/11040  loss 2.166  lr 8.48e-04  |grad| 0.54  1267 с
+    шаг  3250/11040  loss 2.257  lr 8.43e-04  |grad| 0.56  1288 с
+    шаг  3300/11040  loss 2.074  lr 8.38e-04  |grad| 0.54  1312 с
+    шаг  3350/11040  loss 2.159  lr 8.32e-04  |grad| 0.52  1334 с
+    шаг  3400/11040  loss 2.154  lr 8.27e-04  |grad| 0.55  1354 с
+    шаг  3450/11040  loss 2.158  lr 8.22e-04  |grad| 0.55  1376 с
+    шаг  3500/11040  loss 2.156  lr 8.17e-04  |grad| 0.52  1396 с
+    шаг  3550/11040  loss 2.203  lr 8.12e-04  |grad| 0.54  1414 с
+    шаг  3600/11040  loss 2.102  lr 8.06e-04  |grad| 0.54  1431 с
+    шаг  3650/11040  loss 2.051  lr 8.01e-04  |grad| 0.55  1452 с
+    шаг  3700/11040  loss 2.135  lr 7.95e-04  |grad| 0.55  1470 с
+    шаг  3750/11040  loss 2.004  lr 7.90e-04  |grad| 0.53  1489 с
+    шаг  3800/11040  loss 2.173  lr 7.84e-04  |grad| 0.54  1507 с
+    шаг  3850/11040  loss 2.173  lr 7.78e-04  |grad| 0.55  1526 с
+    шаг  3900/11040  loss 2.128  lr 7.73e-04  |grad| 0.52  1543 с
+    шаг  3950/11040  loss 2.026  lr 7.67e-04  |grad| 0.53  1561 с
+    шаг  4000/11040  loss 2.073  lr 7.61e-04  |grad| 0.53  1580 с
+    шаг  4050/11040  loss 2.083  lr 7.55e-04  |grad| 0.52  1602 с
+    шаг  4100/11040  loss 2.120  lr 7.49e-04  |grad| 0.54  1622 с
+Эпоха 3: train loss 2.129, val loss 2.020, val ppl 7.54, время 9.4 мин
+    Once upon a time, there was a little dog named Max. Max loved to play with his ball. One day, Max saw a big, scary cat. The cat was scared and ran away. Max was sad because he lost his ball.  Max's mo
+    шаг  4150/11040  loss 1.966  lr 7.44e-04  |grad| 0.54  1655 с
+    шаг  4200/11040  loss 2.033  lr 7.38e-04  |grad| 0.55  1674 с
+    шаг  4250/11040  loss 1.938  lr 7.32e-04  |grad| 0.54  1692 с
+    шаг  4300/11040  loss 2.092  lr 7.26e-04  |grad| 0.55  1710 с
+    шаг  4350/11040  loss 2.076  lr 7.19e-04  |grad| 0.54  1728 с
+    шаг  4400/11040  loss 2.006  lr 7.13e-04  |grad| 0.52  1749 с
+    шаг  4450/11040  loss 2.064  lr 7.07e-04  |grad| 0.53  1769 с
+    шаг  4500/11040  loss 2.054  lr 7.01e-04  |grad| 0.53  1788 с
+    шаг  4550/11040  loss 2.045  lr 6.95e-04  |grad| 0.54  1807 с
+    шаг  4600/11040  loss 2.031  lr 6.89e-04  |grad| 0.55  1825 с
+    шаг  4650/11040  loss 2.042  lr 6.82e-04  |grad| 0.53  1844 с
+    шаг  4700/11040  loss 1.930  lr 6.76e-04  |grad| 0.53  1862 с
+    шаг  4750/11040  loss 2.093  lr 6.70e-04  |grad| 0.54  1881 с
+    шаг  4800/11040  loss 2.022  lr 6.63e-04  |grad| 0.53  1901 с
+    шаг  4850/11040  loss 2.034  lr 6.57e-04  |grad| 0.52  1921 с
+    шаг  4900/11040  loss 1.982  lr 6.51e-04  |grad| 0.53  1939 с
+    шаг  4950/11040  loss 2.060  lr 6.44e-04  |grad| 0.54  1957 с
+    шаг  5000/11040  loss 1.935  lr 6.38e-04  |grad| 0.54  1975 с
+    шаг  5050/11040  loss 1.965  lr 6.31e-04  |grad| 0.52  1994 с
+    шаг  5100/11040  loss 2.038  lr 6.25e-04  |grad| 0.55  2012 с
+    шаг  5150/11040  loss 2.003  lr 6.18e-04  |grad| 0.52  2030 с
+    шаг  5200/11040  loss 2.008  lr 6.12e-04  |grad| 0.53  2051 с
+    шаг  5250/11040  loss 1.865  lr 6.05e-04  |grad| 0.53  2072 с
+    шаг  5300/11040  loss 2.085  lr 5.99e-04  |grad| 0.54  2090 с
+    шаг  5350/11040  loss 2.042  lr 5.92e-04  |grad| 0.53  2107 с
+    шаг  5400/11040  loss 1.918  lr 5.86e-04  |grad| 0.53  2124 с
+    шаг  5450/11040  loss 2.046  lr 5.79e-04  |grad| 0.54  2141 с
+    шаг  5500/11040  loss 1.981  lr 5.72e-04  |grad| 0.52  2158 с
+Эпоха 4: train loss 2.013, val loss 1.932, val ppl 6.90, время 8.8 мин
+    Once upon a time, there was a little dog named Max. Max loved to play outside in the park with his friends. One day, Max saw a big tree and wanted to climb it. He climbed up the tree and climbed up.  
+    шаг  5550/11040  loss 1.942  lr 5.66e-04  |grad| 0.55  2190 с
+    шаг  5600/11040  loss 1.942  lr 5.59e-04  |grad| 0.57  2209 с
+    шаг  5650/11040  loss 1.971  lr 5.53e-04  |grad| 0.56  2229 с
+    шаг  5700/11040  loss 1.939  lr 5.46e-04  |grad| 0.53  2246 с
+    шаг  5750/11040  loss 2.049  lr 5.39e-04  |grad| 0.55  2263 с
+    шаг  5800/11040  loss 2.079  lr 5.33e-04  |grad| 0.57  2279 с
+    шаг  5850/11040  loss 1.933  lr 5.26e-04  |grad| 0.53  2296 с
+    шаг  5900/11040  loss 1.862  lr 5.20e-04  |grad| 0.53  2313 с
+    шаг  5950/11040  loss 1.887  lr 5.13e-04  |grad| 0.52  2330 с
+    шаг  6000/11040  loss 2.002  lr 5.07e-04  |grad| 0.56  2347 с
+    шаг  6050/11040  loss 2.003  lr 5.00e-04  |grad| 0.55  2367 с
+    шаг  6100/11040  loss 1.954  lr 4.94e-04  |grad| 0.56  2384 с
+    шаг  6150/11040  loss 1.887  lr 4.87e-04  |grad| 0.56  2401 с
+    шаг  6200/11040  loss 1.912  lr 4.81e-04  |grad| 0.56  2418 с
+    шаг  6250/11040  loss 2.041  lr 4.74e-04  |grad| 0.55  2435 с
+    шаг  6300/11040  loss 1.964  lr 4.68e-04  |grad| 0.55  2452 с
+    шаг  6350/11040  loss 1.974  lr 4.61e-04  |grad| 0.56  2470 с
+    шаг  6400/11040  loss 1.917  lr 4.55e-04  |grad| 0.55  2487 с
+    шаг  6450/11040  loss 1.924  lr 4.48e-04  |grad| 0.54  2506 с
+    шаг  6500/11040  loss 2.021  lr 4.42e-04  |grad| 0.54  2525 с
+    шаг  6550/11040  loss 1.901  lr 4.35e-04  |grad| 0.56  2561 с
+    шаг  6600/11040  loss 1.935  lr 4.29e-04  |grad| 0.56  2602 с
+    шаг  6650/11040  loss 1.990  lr 4.23e-04  |grad| 0.57  2642 с
+    шаг  6700/11040  loss 1.871  lr 4.16e-04  |grad| 0.55  2682 с
+    шаг  6750/11040  loss 1.954  lr 4.10e-04  |grad| 0.57  2725 с
+    шаг  6800/11040  loss 1.863  lr 4.04e-04  |grad| 0.55  2765 с
+    шаг  6850/11040  loss 1.847  lr 3.98e-04  |grad| 0.53  2803 с
+Эпоха 5: train loss 1.918, val loss 1.869, val ppl 6.48, время 11.7 мин
+    Once upon a time, there was a little dog named Max. Max loved to play outside in the park with his friends. One day, Max's owner took him to the park to play. Max was so excited to play on the swings 
+    шаг  6900/11040  loss 1.844  lr 3.92e-04  |grad| 0.53  2884 с
+    шаг  6950/11040  loss 1.829  lr 3.85e-04  |grad| 0.56  2926 с
+    шаг  7000/11040  loss 1.817  lr 3.79e-04  |grad| 0.57  2970 с
+    шаг  7050/11040  loss 1.827  lr 3.73e-04  |grad| 0.56  3014 с
+    шаг  7100/11040  loss 1.938  lr 3.67e-04  |grad| 0.56  3058 с
+    шаг  7150/11040  loss 1.826  lr 3.61e-04  |grad| 0.54  3101 с
+    шаг  7200/11040  loss 1.941  lr 3.55e-04  |grad| 0.58  3142 с
+    шаг  7250/11040  loss 1.895  lr 3.49e-04  |grad| 0.56  3187 с
+    шаг  7300/11040  loss 1.853  lr 3.43e-04  |grad| 0.55  3229 с
+    шаг  7350/11040  loss 1.818  lr 3.38e-04  |grad| 0.56  3269 с
+    шаг  7400/11040  loss 1.841  lr 3.32e-04  |grad| 0.57  3310 с
+    шаг  7450/11040  loss 1.871  lr 3.26e-04  |grad| 0.57  3355 с
+    шаг  7500/11040  loss 1.762  lr 3.20e-04  |grad| 0.57  3400 с
+    шаг  7550/11040  loss 1.770  lr 3.15e-04  |grad| 0.54  3442 с
+    шаг  7600/11040  loss 1.829  lr 3.09e-04  |grad| 0.55  3481 с
+    шаг  7650/11040  loss 1.831  lr 3.04e-04  |grad| 0.56  3521 с
+    шаг  7700/11040  loss 1.972  lr 2.98e-04  |grad| 0.57  3565 с
+    шаг  7750/11040  loss 1.859  lr 2.93e-04  |grad| 0.56  3604 с
+    шаг  7800/11040  loss 1.882  lr 2.87e-04  |grad| 0.57  3642 с
+    шаг  7850/11040  loss 1.841  lr 2.82e-04  |grad| 0.56  3681 с
+    шаг  7900/11040  loss 1.828  lr 2.77e-04  |grad| 0.56  3726 с
+    шаг  7950/11040  loss 1.821  lr 2.72e-04  |grad| 0.56  3770 с
+    шаг  8000/11040  loss 1.784  lr 2.66e-04  |grad| 0.54  3810 с
+    шаг  8050/11040  loss 1.836  lr 2.61e-04  |grad| 0.55  3850 с
+    шаг  8100/11040  loss 1.875  lr 2.56e-04  |grad| 0.57  3891 с
+    шаг  8150/11040  loss 1.798  lr 2.51e-04  |grad| 0.56  3935 с
+    шаг  8200/11040  loss 1.723  lr 2.47e-04  |grad| 0.56  3973 с
+    шаг  8250/11040  loss 1.831  lr 2.42e-04  |grad| 0.59  4015 с
+Эпоха 6: train loss 1.840, val loss 1.824, val ppl 6.20, время 20.0 мин
+    Once upon a time, there was a little dog named Spot. Spot loved to play with his ball. One day, Spot saw a big, red ball. He wanted to play with the ball, but he was too small. Spot tried to push the 
+    шаг  8300/11040  loss 1.756  lr 2.37e-04  |grad| 0.55  4105 с
+    шаг  8350/11040  loss 1.770  lr 2.32e-04  |grad| 0.57  4149 с
+    шаг  8400/11040  loss 1.845  lr 2.28e-04  |grad| 0.59  4190 с
+    шаг  8450/11040  loss 1.790  lr 2.23e-04  |grad| 0.58  4230 с
+    шаг  8500/11040  loss 1.799  lr 2.19e-04  |grad| 0.58  4273 с
+    шаг  8550/11040  loss 1.741  lr 2.14e-04  |grad| 0.54  4317 с
+    шаг  8600/11040  loss 1.685  lr 2.10e-04  |grad| 0.57  4356 с
+    шаг  8650/11040  loss 1.855  lr 2.06e-04  |grad| 0.57  4396 с
+    шаг  8700/11040  loss 1.780  lr 2.01e-04  |grad| 0.59  4436 с
+    шаг  8750/11040  loss 1.846  lr 1.97e-04  |grad| 0.58  4482 с
+    шаг  8800/11040  loss 1.751  lr 1.93e-04  |grad| 0.56  4556 с
+    шаг  8850/11040  loss 1.784  lr 1.89e-04  |grad| 0.59  31169 с
+    шаг  8900/11040  loss 1.818  lr 1.85e-04  |grad| 0.58  31240 с
+    шаг  8950/11040  loss 1.765  lr 1.82e-04  |grad| 0.56  31305 с
+    шаг  9000/11040  loss 1.817  lr 1.78e-04  |grad| 0.59  31366 с
+    шаг  9050/11040  loss 1.798  lr 1.74e-04  |grad| 0.59  31422 с
+    шаг  9100/11040  loss 1.773  lr 1.71e-04  |grad| 0.57  31474 с
+    шаг  9150/11040  loss 1.785  lr 1.67e-04  |grad| 0.57  31527 с
+    шаг  9200/11040  loss 1.850  lr 1.64e-04  |grad| 0.59  31549 с
+    шаг  9250/11040  loss 1.807  lr 1.60e-04  |grad| 0.59  31559 с
+    шаг  9300/11040  loss 1.782  lr 1.57e-04  |grad| 0.58  31570 с
+    шаг  9350/11040  loss 1.791  lr 1.54e-04  |grad| 0.58  31581 с
+    шаг  9400/11040  loss 1.782  lr 1.51e-04  |grad| 0.58  31592 с
+    шаг  9450/11040  loss 1.808  lr 1.48e-04  |grad| 0.59  31603 с
+    шаг  9500/11040  loss 1.713  lr 1.45e-04  |grad| 0.56  31614 с
+    шаг  9550/11040  loss 1.814  lr 1.42e-04  |grad| 0.58  31624 с
+    шаг  9600/11040  loss 1.761  lr 1.39e-04  |grad| 0.57  31635 с
+    шаг  9650/11040  loss 1.691  lr 1.37e-04  |grad| 0.58  31645 с
+Эпоха 7: train loss 1.784, val loss 1.791, val ppl 6.00, время 459.5 мин
+    Once upon a time, there was a little dog named Max. Max loved to play with his ball. One day, Max saw a big, red ball in the yard. He wanted to play with it, but he was too small to reach it.  Max saw
+    шаг  9700/11040  loss 1.776  lr 1.34e-04  |grad| 0.59  31663 с
+    шаг  9750/11040  loss 1.798  lr 1.32e-04  |grad| 0.59  31674 с
+    шаг  9800/11040  loss 1.772  lr 1.29e-04  |grad| 0.57  31685 с
+    шаг  9850/11040  loss 1.679  lr 1.27e-04  |grad| 0.58  31696 с
+    шаг  9900/11040  loss 1.715  lr 1.25e-04  |grad| 0.60  31708 с
+    шаг  9950/11040  loss 1.827  lr 1.23e-04  |grad| 0.60  31720 с
+    шаг 10000/11040  loss 1.661  lr 1.21e-04  |grad| 0.57  31734 с
+    шаг 10050/11040  loss 1.768  lr 1.19e-04  |grad| 0.59  31749 с
+    шаг 10100/11040  loss 1.751  lr 1.17e-04  |grad| 0.59  31765 с
+    шаг 10150/11040  loss 1.714  lr 1.15e-04  |grad| 0.60  31780 с
+    шаг 10200/11040  loss 1.684  lr 1.14e-04  |grad| 0.59  31794 с
+    шаг 10250/11040  loss 1.762  lr 1.12e-04  |grad| 0.59  31808 с
+    шаг 10300/11040  loss 1.690  lr 1.11e-04  |grad| 0.58  31822 с
+    шаг 10350/11040  loss 1.772  lr 1.09e-04  |grad| 0.61  31835 с
+    шаг 10400/11040  loss 1.845  lr 1.08e-04  |grad| 0.59  31849 с
+    шаг 10450/11040  loss 1.775  lr 1.07e-04  |grad| 0.62  31863 с
+    шаг 10500/11040  loss 1.698  lr 1.06e-04  |grad| 0.59  31877 с
+    шаг 10550/11040  loss 1.659  lr 1.05e-04  |grad| 0.59  31893 с
+    шаг 10600/11040  loss 1.740  lr 1.04e-04  |grad| 0.59  31910 с
+    шаг 10650/11040  loss 1.856  lr 1.03e-04  |grad| 0.62  31927 с
+    шаг 10700/11040  loss 1.771  lr 1.02e-04  |grad| 0.60  31945 с
+    шаг 10750/11040  loss 1.744  lr 1.02e-04  |grad| 0.61  31961 с
+    шаг 10800/11040  loss 1.898  lr 1.01e-04  |grad| 0.63  31976 с
+    шаг 10850/11040  loss 1.723  lr 1.01e-04  |grad| 0.59  31991 с
+    шаг 10900/11040  loss 1.831  lr 1.00e-04  |grad| 0.63  32006 с
+    шаг 10950/11040  loss 1.731  lr 1.00e-04  |grad| 0.60  32022 с
+    шаг 11000/11040  loss 1.749  lr 1.00e-04  |grad| 0.60  32037 с
+Эпоха 8: train loss 1.741, val loss 1.779, val ppl 5.92, время 6.8 мин
+    Once upon a time, there was a little dog named Max. Max loved to play with his ball. One day, Max's owner took him to the park to play. Max was very excited to play with his ball.  At the park, Max sa
+
+Обучение завершено за 534.4 мин

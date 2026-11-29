@@ -6,3 +6,4 @@
 |---|---|
 | [lab01](lab01/) | Классификация, регрессия, Transfer Learning |
 | [lab02](lab02/) | Решение задач NLP: NLTK, TF-IDF, LDA, дообучение DistilBERT (Hugging Face) |
+| [lab03](lab03/) | Генеративная модель: GPT с нуля на PyTorch (TinyStories), сравнение с дообученной distilgpt2 |

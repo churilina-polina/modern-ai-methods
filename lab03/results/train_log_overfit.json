@@ -1,0 +1,868 @@
+{
+  "run": "overfit",
+  "hparams": {
+    "Параметров модели": "12,318,720",
+    "Блоков / голов / размерность": "6 / 6 / 384",
+    "Окно контекста": 256,
+    "Размер словаря": 4096,
+    "Размер батча": 32,
+    "Токенов за шаг": 8192,
+    "Эпох": 40,
+    "Шагов за эпоху": 13,
+    "Всего шагов": 520,
+    "Оптимизатор": "AdamW (betas 0.9, 0.95)",
+    "Скорость обучения": "0.001 -> 0.0001",
+    "Расписание": "линейный разогрев 50 шагов + косинус",
+    "Weight decay": 0.0,
+    "Dropout": 0.0,
+    "Ограничение нормы градиента": 1.0,
+    "Точность вычислений": "bfloat16 (autocast), валидация в float32",
+    "Доля обучающих данных": 0.01,
+    "Маска причинности": "да",
+    "Устройство": "mps (arm)",
+    "PyTorch": "2.15.0"
+  },
+  "steps": [
+    {
+      "step": 0,
+      "loss": 8.352760314941406,
+      "lr": 2e-05,
+      "grad_norm": 7.749716758728027
+    },
+    {
+      "step": 10,
+      "loss": 7.03346061706543,
+      "lr": 0.00021999999999999998,
+      "grad_norm": 2.782256603240967
+    },
+    {
+      "step": 20,
+      "loss": 6.028104782104492,
+      "lr": 0.00042,
+      "grad_norm": 1.473362684249878
+    },
+    {
+      "step": 30,
+      "loss": 5.207937240600586,
+      "lr": 0.00062,
+      "grad_norm": 0.9739094972610474
+    },
+    {
+      "step": 40,
+      "loss": 4.722072124481201,
+      "lr": 0.00082,
+      "grad_norm": 1.1996679306030273
+    },
+    {
+      "step": 50,
+      "loss": 4.4676666259765625,
+      "lr": 0.001,
+      "grad_norm": 1.1020506620407104
+    },
+    {
+      "step": 60,
+      "loss": 4.326732635498047,
+      "lr": 0.000998995095380419,
+      "grad_norm": 0.7095885872840881
+    },
+    {
+      "step": 70,
+      "loss": 3.990330219268799,
+      "lr": 0.000995984869669651,
+      "grad_norm": 0.9056570529937744
+    },
+    {
+      "step": 80,
+      "loss": 3.986130475997925,
+      "lr": 0.000990982767266464,
+      "grad_norm": 0.881220281124115
+    },
+    {
+      "step": 90,
+      "loss": 3.832463026046753,
+      "lr": 0.0009840111287744695,
+      "grad_norm": 0.7027512192726135
+    },
+    {
+      "step": 100,
+      "loss": 3.7434873580932617,
+      "lr": 0.0009751010912235635,
+      "grad_norm": 0.8795177340507507
+    },
+    {
+      "step": 110,
+      "loss": 3.6217663288116455,
+      "lr": 0.000964292449004393,
+      "grad_norm": 0.8338866829872131
+    },
+    {
+      "step": 120,
+      "loss": 3.545351028442383,
+      "lr": 0.0009516334761369466,
+      "grad_norm": 0.7886078953742981
+    },
+    {
+      "step": 130,
+      "loss": 3.4446449279785156,
+      "lr": 0.0009371807106670628,
+      "grad_norm": 0.8871002197265625
+    },
+    {
+      "step": 140,
+      "loss": 3.35148286819458,
+      "lr": 0.0009209987021537922,
+      "grad_norm": 0.7758492231369019
+    },
+    {
+      "step": 150,
+      "loss": 3.1931893825531006,
+      "lr": 0.0009031597233753975,
+      "grad_norm": 0.8965272903442383
+    },
+    {
+      "step": 160,
+      "loss": 3.1379973888397217,
+      "lr": 0.000883743447541581,
+      "grad_norm": 0.9373316168785095
+    },
+    {
+      "step": 170,
+      "loss": 2.977663993835449,
+      "lr": 0.0008628365924535891,
+      "grad_norm": 0.8995878100395203
+    },
+    {
+      "step": 180,
+      "loss": 3.0357491970062256,
+      "lr": 0.000840532533201461,
+      "grad_norm": 0.9455004930496216
+    },
+    {
+      "step": 190,
+      "loss": 2.974541187286377,
+      "lr": 0.0008169308851282099,
+      "grad_norm": 0.9424501657485962
+    },
+    {
+      "step": 200,
+      "loss": 2.703603744506836,
+      "lr": 0.0007921370589235177,
+      "grad_norm": 1.0264689922332764
+    },
+    {
+      "step": 210,
+      "loss": 2.5530569553375244,
+      "lr": 0.0007662617898340077,
+      "grad_norm": 0.9959818124771118
+    },
+    {
+      "step": 220,
+      "loss": 2.6495590209960938,
+      "lr": 0.0007394206430927508,
+      "grad_norm": 1.0583412647247314
+    },
+    {
+      "step": 230,
+      "loss": 2.424139976501465,
+      "lr": 0.0007117334977768808,
+      "grad_norm": 1.0811285972595215
+    },
+    {
+      "step": 240,
+      "loss": 2.3978610038757324,
+      "lr": 0.0006833240113985353,
+      "grad_norm": 1.192888617515564
+    },
+    {
+      "step": 250,
+      "loss": 2.224846601486206,
+      "lr": 0.0006543190676203878,
+      "grad_norm": 1.1322933435440063
+    },
+    {
+      "step": 260,
+      "loss": 2.0706706047058105,
+      "lr": 0.0006248482095624086,
+      "grad_norm": 1.180795431137085
+    },
+    {
+      "step": 270,
+      "loss": 2.1253268718719482,
+      "lr": 0.0005950430612308444,
+      "grad_norm": 1.181909441947937
+    },
+    {
+      "step": 280,
+      "loss": 2.061091423034668,
+      "lr": 0.0005650367396534536,
+      "grad_norm": 1.2639460563659668
+    },
+    {
+      "step": 290,
+      "loss": 1.9591443538665771,
+      "lr": 0.0005349632603465466,
+      "grad_norm": 1.3243727684020996
+    },
+    {
+      "step": 300,
+      "loss": 1.7500699758529663,
+      "lr": 0.0005049569387691557,
+      "grad_norm": 1.2075201272964478
+    },
+    {
+      "step": 310,
+      "loss": 1.7412056922912598,
+      "lr": 0.00047515179043759146,
+      "grad_norm": 1.264322280883789
+    },
+    {
+      "step": 320,
+      "loss": 1.7221896648406982,
+      "lr": 0.0004456809323796122,
+      "grad_norm": 1.3351174592971802
+    },
+    {
+      "step": 330,
+      "loss": 1.6228636503219604,
+      "lr": 0.0004166759886014647,
+      "grad_norm": 1.3133444786071777
+    },
+    {
+      "step": 340,
+      "loss": 1.459441065788269,
+      "lr": 0.0003882665022231193,
+      "grad_norm": 1.2847837209701538
+    },
+    {
+      "step": 350,
+      "loss": 1.5023517608642578,
+      "lr": 0.0003605793569072493,
+      "grad_norm": 1.4103373289108276
+    },
+    {
+      "step": 360,
+      "loss": 1.3182653188705444,
+      "lr": 0.0003337382101659923,
+      "grad_norm": 1.3056385517120361
+    },
+    {
+      "step": 370,
+      "loss": 1.3190912008285522,
+      "lr": 0.0003078629410764823,
+      "grad_norm": 1.3475449085235596
+    },
+    {
+      "step": 380,
+      "loss": 1.1474971771240234,
+      "lr": 0.00028306911487179014,
+      "grad_norm": 1.2967371940612793
+    },
+    {
+      "step": 390,
+      "loss": 1.1246840953826904,
+      "lr": 0.0002594674667985389,
+      "grad_norm": 1.3526904582977295
+    },
+    {
+      "step": 400,
+      "loss": 1.1409802436828613,
+      "lr": 0.00023716340754641099,
+      "grad_norm": 1.3755451440811157
+    },
+    {
+      "step": 410,
+      "loss": 1.0174040794372559,
+      "lr": 0.00021625655245841908,
+      "grad_norm": 1.286203145980835
+    },
+    {
+      "step": 420,
+      "loss": 0.923270583152771,
+      "lr": 0.00019684027662460256,
+      "grad_norm": 1.3234038352966309
+    },
+    {
+      "step": 430,
+      "loss": 0.9047843813896179,
+      "lr": 0.00017900129784620796,
+      "grad_norm": 1.28623366355896
+    },
+    {
+      "step": 440,
+      "loss": 0.9093480110168457,
+      "lr": 0.00016281928933293738,
+      "grad_norm": 1.3056840896606445
+    },
+    {
+      "step": 450,
+      "loss": 0.866182804107666,
+      "lr": 0.0001483665238630535,
+      "grad_norm": 1.2725311517715454
+    },
+    {
+      "step": 460,
+      "loss": 0.7802616357803345,
+      "lr": 0.00013570755099560704,
+      "grad_norm": 1.2469366788864136
+    },
+    {
+      "step": 470,
+      "loss": 0.7243425846099854,
+      "lr": 0.0001248989087764366,
+      "grad_norm": 1.1885524988174438
+    },
+    {
+      "step": 480,
+      "loss": 0.7373398542404175,
+      "lr": 0.0001159888712255306,
+      "grad_norm": 1.2429935932159424
+    },
+    {
+      "step": 490,
+      "loss": 0.7299233675003052,
+      "lr": 0.00010901723273353596,
+      "grad_norm": 1.2759755849838257
+    },
+    {
+      "step": 500,
+      "loss": 0.694028377532959,
+      "lr": 0.000104015130330349,
+      "grad_norm": 1.1905206441879272
+    },
+    {
+      "step": 510,
+      "loss": 0.6569072604179382,
+      "lr": 0.00010100490461958108,
+      "grad_norm": 1.1311652660369873
+    }
+  ],
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "val_loss": 8.350874542293692,
+      "val_ppl": 4233.8818332446535
+    },
+    {
+      "epoch": 1,
+      "train_loss": 7.4657428448016825,
+      "val_loss": 6.75157462137155,
+      "val_ppl": 855.4046410526462,
+      "time_s": 28.473119974136353,
+      "steps": 13,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "Tom was sad because": "Tom was sad because.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 6.125304772303655,
+      "val_loss": 5.492640190278953,
+      "val_ppl": 242.89765706368343,
+      "time_s": 23.945987701416016,
+      "steps": 26,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named and and.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a time, \" the day, \" the little girl was a time, \" was a time, \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \", \",",
+        "Tom was sad because": "Tom was sad because.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.127588528853196,
+      "val_loss": 4.848305305626573,
+      "val_ppl": 127.52409225701795,
+      "time_s": 25.507068157196045,
+      "steps": 39,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named \"I was a time, \"I the park. She was a time, \"I had a big little girl named \"I the little girl named the park. She was a time, \"I was a time, \"I a time, \"I was a big, \"I was a time, \"I was a time, \"I a time, \"I girl named \"I a time",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big, \"I the park.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "Tom was sad because": "Tom was sad because he was a time, \"I to the little girl named the park. She was a big little girl named the little girl named the little girl. She was a big and the little girl named the park. She was a time, \"I the little girl was a big and the little girl named the little girl named \"I the park. She was a little girl was a big and the little"
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.591451388138991,
+      "val_loss": 4.514503234104313,
+      "val_ppl": 91.33218403700204,
+      "time_s": 31.969862937927246,
+      "steps": 52,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily.\n\n\n\n\n\n\n\n\n\"I have a big, the little girl named Lily. He was a big little girl named Lily. She was a big little girl named Lily. She was a big, the little girl named Lily. He was a big little girl named Lily. She was very happy. She was very happy. She was a big and the little girl named",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big little girl named Lily.\n\n\n\n\n\n\n\n\"I you. He was a big girl named Lily. She was a big friends. She was very happy. She was very happy. She was very happy. She was a big, the other. She was very happy. She was very happy. She was very happy. She was a big friends. She was a",
+        "Tom was sad because": "Tom was sad because he was very happy.\n\n\n\n\n\n\n\n\"I have a big, the little girl named Lily. He was very happy. He was very happy. He was a big girl named Lily. She was very happy. She was a big, the little girl named Lily. He was very happy. She was very happy. She was very happy and the little girl named Lily."
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.264262712918795,
+      "val_loss": 4.33964769353475,
+      "val_ppl": 76.68051953615826,
+      "time_s": 40.49499583244324,
+      "steps": 65,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily was a little girl named Lily. He was a little girl named Lily. He was a little girl named Lily. He was a time, he was a little girl named Lily. He was so he was a little girl named Lily. He was a little girl named Lily. He was so he was so he was so he was a time, he was so he was so he was so he",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big and said, \"I'm a big man. He was a big, \"I'm a big, \"I'm a big man. He was a big man. He was a big man. He was a big and said, \"I'm not want to be fun. He was a big and said, \"I'm a big and said, \"I'm a big and said",
+        "Tom was sad because": "Tom was sad because he was so he was very happy to be happy. He was so he was very happy. He was so he was very happy. He was so he was very happy. He was so he was very happy. He was so he was very happy. He was very happy to be happy. He was so he was very happy to be happy. He was so he was very happy. He was"
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.050288127018855,
+      "val_loss": 4.240896747869312,
+      "val_ppl": 69.4701210977449,
+      "time_s": 37.75936198234558,
+      "steps": 78,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. The girl named Lily. The girl was a little girl named Lily. The girl named Lily. The girl named Lily. She was a little girl named Lily. She was a little girl named Lily. She was a little girl named Lily. She was a little girl named Lily. She was so happy. She was a little girl named Lily. She was a little girl named Lily. She",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big, Lily was so happy. She was so happy. She was so happy. She was so happy. She was so happy. She was so happy. She was so happy. She was so happy. She was so happy. She was a little girl named Lily. She was so happy. She was so happy. She was so happy. She was so happy. She was so happy",
+        "Tom was sad because": "Tom was sad because he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was so he was"
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.89298939704895,
+      "val_loss": 4.180913497148186,
+      "val_ppl": 65.42559201596805,
+      "time_s": 39.70607590675354,
+      "steps": 91,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Timmy. The little girl named Timmy. He was so happy. He was so happy and he was so happy. He was so happy and he was so happy. He was so happy and he had to play with his friends. He was so happy that he had to play with his friends. He was so happy and he was so happy. He was so happy. He wanted to play with his",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big hug. She was so happy that she had a big, she had a big hug.\n\n\n\n\"I'm sorry, Lily.\n\n\n\"I'm sorry, Lily said.\n\"I'm sorry, Lily.\n\n\n\"I'm sorry, Lily said.\n\n\"I'm sorry, \"I'm sorry, Lily.\n\n\n\"I",
+        "Tom was sad because": "Tom was sad because he was so happy that he was so happy. He was so happy that he had to play with his friends. He was so happy and he had to play with his mom. He was so happy. He was so happy. He was so happy and he had to play with his friends. He was so happy. He was so happy and he had to play with his friends. He was so"
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.7519591404841495,
+      "val_loss": 4.116611753053373,
+      "val_ppl": 61.3510173077818,
+      "time_s": 44.14923810958862,
+      "steps": 104,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. One day, Lily. Lily's mom. Lily's mom said, Lily's mom. Lily's mom. Lily's mom. Lily's mom and said, Lily's mom and said, \"I'm sorry to the park. \"I'm sorry to the park. \"I'm you can have to the park. \"I'm you can have to the park. \"I'm you",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She was so happy and said, \"I'm you can't want to the park. I have a big tree. I have a big tree. I have to the park. I have to the man. I have a big tree. I have to the man. I have to the man. I have to the man. I have to the man. I have to the",
+        "Tom was sad because": "Tom was sad because he was so he was so he had to his he was so he was so he was so he had to his he was so he was so he was so he was so he was so he was so he was so he was so he was so he had to his he was so he was so he was so he was so he was so he was so he was so he was so he was"
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.623513496839083,
+      "val_loss": 4.068295918840284,
+      "val_ppl": 58.45726174846048,
+      "time_s": 35.28960204124451,
+      "steps": 117,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Timmy. Timmy's mom. Timmy's mom. Timmy's mom said he was very happy to play with his friends. Timmy's mom. Timmy's mom. Timmy's mom and Timmy's mom and said to Timmy's mom and Timmy's mom and Timmy's mom. Timmy's mom and Timmy's mom and Timmy's mom and Timmy's mom and Timmy's mom and Timmy's mom and Timmy's",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw the park.\n\n\n\"Look, it was a big, a big, a big, a big, a big tree. It was a big tree. He was a big tree. He was very happy. He was very happy. He was happy. He was happy. He wanted to the bird. He wanted to play with his friend. He wanted to the bird. He was happy",
+        "Tom was sad because": "Tom was sad because he was not happy.\n\n\"No, you, you can I will you!\"\n\n\"I'm sorry, you can I have to the fire. I have to the fire. I have to the fire. I have to the fire. I have to the fire. I have to the water. I have to the fire. I have to the water. I have a big and"
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.4904890610621524,
+      "val_loss": 4.018247238675454,
+      "val_ppl": 55.60356059449624,
+      "time_s": 30.129323959350586,
+      "steps": 130,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her friends. She loved to play with her friends. She loved to play with her friends. She loved to play with her friends. She loved to play with her friends.",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She was so she saw a big, but she saw a big, but it was so she saw a big tree. She was so excited to the park. She was so happy that she saw a big, but she saw a big, but she saw a big, but it.\n\nLily was so she saw a big, but she saw the park. She was so",
+        "Tom was sad because": "Tom was sad because he was so he could. He had to play with his friends."
+      }
+    },
+    {
+      "epoch": 11,
+      "train_loss": 3.3817518674410305,
+      "val_loss": 3.9713841438845034,
+      "val_ppl": 53.05791983275728,
+      "time_s": 34.4581561088562,
+      "steps": 143,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Tim. He was very sad. He was very sad. He was very sad. He was very happy. He was very happy to play with his friend. He was very happy.\n\nOne day, he was a big, he was very happy to play with his friend, but he was very happy. He was very happy. He was very happy. He was very happy. He was",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She was very happy. She was very happy. She wanted to her and put her mom. She wanted to her mom.\n\n\"What is that it. I have a good for a big, Lily said.\n\n\"I'm sorry, Lily said. \"It is a big, Lily. You are you want to be careful. You are you want to be",
+        "Tom was sad because": "Tom was sad because he could not want to be.\n\n\"No, I'm sorry, I want to be a big, you. I want to be a big tree. I want to be a big tree. I want to be careful. I want to be careful. I want to be careful.\n\n\"I'm sorry, Lily, Lily, Lily, Lily's mom. She wanted to her"
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 3.2317682779752293,
+      "val_loss": 3.9298818021788633,
+      "val_ppl": 50.90096093094996,
+      "time_s": 39.59608602523804,
+      "steps": 156,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She was a big tree. She was very sad and wanted to play with her. She was very happy. She was a big hug. She was very happy. She was very happy and she was very happy.\n\nOne day, Lily's mom told her to play with her to play with her mom what she was a big hug. She was a big hug. She was a",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She was very happy and saw a big tree.\n\n\"I'm sorry, Lily, Lily, Lily, Lily. \"Lily and Lily. She wanted to go to go to go to go to go to go to go to go to the park.\n\nLily and Lily said. She asked her to the park. She said, \"I'm sorry, \"I",
+        "Tom was sad because": "Tom was sad because he was not scared. He was not like to be careful. He was not like to be careful.\n\nThe little boy was so he was so he was so he was so he was so he was so he could not like to his friends. He was so he could not like to be careful.\n\nThe little boy was so he was so he was so he was so he was"
+      }
+    },
+    {
+      "epoch": 13,
+      "train_loss": 3.1319535878988414,
+      "val_loss": 3.9107819317806105,
+      "val_ppl": 49.93798480829329,
+      "time_s": 35.06931805610657,
+      "steps": 169,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Timmy. He was very happy and he was very happy.\n\nOne day, Timmy's mom told him that he found a big tree, he saw a big tree. He wanted to play with his house. He wanted to play with his house. He put his house.\n\n\"Look, I have a big, I have a big, I have a big tree. I have a",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She wanted to play with her mom. She wanted to play with her mom. She put her mom told her mom. She put her mom told her that she put her mom that she put her mom that she was not want her mom that she didn't want her mom that she didn't want her mom to her mom to her.\n\nLily's mom told her that her",
+        "Tom was sad because": "Tom was sad because he was not too. He wanted to play with his mom. He said, \"I'm sorry, but it is not want to be careful. You are you want to be careful. You can't want to be careful. You can't want to be careful. You are you want to be happy. You are happy."
+      }
+    },
+    {
+      "epoch": 14,
+      "train_loss": 2.986734390258789,
+      "val_loss": 3.8948657239634845,
+      "val_ppl": 49.149453325790915,
+      "time_s": 33.46787691116333,
+      "steps": 182,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Timmy. Timmy loved to play outside. Timmy loved to play with his friends. One day, Timmy's mom said his mom, \"I want to be careful when you want to be careful when you want to be careful.\"\n\nTimmy said, \"Yes, I have fun!\" Timmy and said, \"Yes, I have fun!\" Timmy said, \"Thank you, Timmy.\" Timmy felt better",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She wanted to play with her mom. She wanted to play with her mom. She said they had a new friend. She wanted to be careful and put her mom and put her mom and put her mom and put her mom in the park. She said they had to her mom and put her mom in the park. She wanted to be careful and put her mom in the park",
+        "Tom was sad because": "Tom was sad because he could help him. He wanted to help him and he could help him and he could help him. He was not know what to help him. He was so he could help him and he could help him. He was so he could help him and he could help him. He was so he could help him and he could help him. He was so he could help him. He was so"
+      }
+    },
+    {
+      "epoch": 15,
+      "train_loss": 2.8700063778803897,
+      "val_loss": 3.898942810321144,
+      "val_ppl": 49.35024894382348,
+      "time_s": 33.35697889328003,
+      "steps": 195,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her friends. One day, Lily's mom said, \"Look, Lily, Lily, Lily, Lily, can't want to be fun to be fun.\n\nLily, Lily. She said, \"We can't want to be fun.\"\n\nLily smiled and said, \"Let's go to be fun.\"\n\nLily smiled and said, \"",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big box. She wanted to play with her mom. She wanted to make it up her mom. She asked her mom. She asked her mom if she could make her mom. She said her mom. She said she could make her mom. She put her mom and put her mom. She put her mom. She put her mom on her mom. She put her mom and put her mom",
+        "Tom was sad because": "Tom was sad because he had a big house. He wanted to be a big tree. He wanted to get it. He wanted to get it in the tree. He wanted to the tree. He wanted to get it. He asked his mom. He said he could not to help him.\n\nHe was his mom. He said he was too. He said he could not to his mom. He said he"
+      }
+    },
+    {
+      "epoch": 16,
+      "train_loss": 2.7495372478778544,
+      "val_loss": 3.89463387340945,
+      "val_ppl": 49.1380593187113,
+      "time_s": 27.931551933288574,
+      "steps": 208,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys. One day, Lily's mom said, \"I don't want to be careful when I want to be careful when you can I want to be careful.\"\n\nLily: \"I want to be careful, you want to be careful with me, you.\"\n\nLily smiled and said, \"I want to me, Lily. You can't",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree. She saw a big tree and saw a big tree. She saw a big tree. She saw the tree and saw the tree. She saw a big tree. She wanted to see it was very big, but it was very big, shiny box.\n\n\"What have it?\" she asked her, but she asked.\n\n\"I know, Lily, Lily, Lily",
+        "Tom was sad because": "Tom was sad because he had never to be careful with others."
+      }
+    },
+    {
+      "epoch": 17,
+      "train_loss": 2.60368196780865,
+      "val_loss": 3.911456601064008,
+      "val_ppl": 49.97168780062666,
+      "time_s": 28.481056928634644,
+      "steps": 221,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys and play with her toys. One day, Lily's mom said, \"I have a big, Lily's mommy. Lily didn't want to be happy to be happy to be happy to be happy to be happy.\n\nLily and went to the park with her. She had a big hug. She had a big hug and had a big hug",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree and saw a tree. She wanted to see what was too. She wanted to get a big tree and put it on the tree.\n\n\"Look, Lily, Lily, Lily, Lily, Lily, but she did not want to be careful.\n\nLily's sad. She wanted to be careful and put her mom said. She wanted to be happy and put her hands",
+        "Tom was sad because": "Tom was sad because he could help him feel sad. He wanted to be a big, but he could not find a big box. He was not want to get a big box.\n\nTim was sad, but he could not want his mom. He wanted to be careful and make his mom to be careful. He wanted to be careful and make his mom to be careful. He wanted to be careful and make"
+      }
+    },
+    {
+      "epoch": 18,
+      "train_loss": 2.453669731433575,
+      "val_loss": 3.956100725589838,
+      "val_ppl": 52.25317871210904,
+      "time_s": 27.951823234558105,
+      "steps": 234,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys and play with her toys. One day, Lily's mommy told her that it's mommy told her that it's mommy put on the park to be a that it on the park to be a big adventure. Lily didn't want to be careful and put on the park to be happy to be happy and be careful.\n\nAt the park, Lily",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw something special. She wanted to put it in the park and put it in the park. She saw a big tree and saw it in the park. It was a big tree and scary. It was a big and scary. It was a big and scary. It was a big and scared. It was a big smile. It was a big smile. It was scared and scared. It was scared",
+        "Tom was sad because": "Tom was sad because he didn't want to be careful. He wanted to be careful when he didn't want to be careful when he got to be careful. He said to the park. He said, \"I'm going to be careful when I'm going to be careful when you want to be careful when you want to be careful when you want to be careful when you want to be careful when you.\"\n\n"
+      }
+    },
+    {
+      "epoch": 19,
+      "train_loss": 2.3975907472463756,
+      "val_loss": 3.9692108227104863,
+      "val_ppl": 52.94273314630643,
+      "time_s": 30.634896278381348,
+      "steps": 247,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Mittens. Mittens loved to play outside in the garden. One day, Mittens wanted to play with her mommy and daddy. Mittens didn't want to play with her toys and play with her toys. One day, Mittens's mommy asked her to play on the store. Mittens didn't want to be fun to be good friends.\n\nAfter that day, Mittens didn't want to be careful and always",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big box in the box. She wanted to go on the box and put on her mom. She said, \"I'm glad you, Lily, but you want to be careful and be careful. I love you.\"\n\nLily smiled and said, \"I'm sorry, Lily. I love you. I love you too.\"\n\nLily smiled and said, \"Thank you, Lily",
+        "Tom was sad because": "Tom was sad because he could not find a big tree. He wanted to get hurt his friend, but he could not find a big box. He tried to get hurt.\n\nTim was sad, but he did not want to cry. He wanted to get to the box. He asked his mom if he could not find a big box. He said, \"I'm sorry, but you doing a good idea"
+      }
+    },
+    {
+      "epoch": 20,
+      "train_loss": 2.2394588727217455,
+      "val_loss": 4.003265524820622,
+      "val_ppl": 54.77673307221526,
+      "time_s": 34.47030210494995,
+      "steps": 260,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys. One day, Lily's mom said they would make the park with her toys. Lily was very happy and never play with her brother.\n\nOne day, Lily's mom went to the park with her and put her mom. She wanted to play with her mom. She wanted to make a big box and make a big box on the box on",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw something special that she was so excited that she could have found a big box. She wanted to find a big box and put it on her mom. She took a big smile and put her mom. She took her mom and put her mom. She took her and put her mom. She put her on her mom in her room and put her room. She put her mom in her mom and put",
+        "Tom was sad because": "Tom was sad because he could not find a big tree. He wanted to see it. He tried, but he wanted to get no, but he didn't want to get it.\n\n\"No, you can't want to go,\" he said. \"I'm going to the box.\"\n\n\"I'm going to the box,\" he said.\n\n\"I'm going to the box,\" he"
+      }
+    },
+    {
+      "epoch": 21,
+      "train_loss": 2.103393077850342,
+      "val_loss": 4.066820222425489,
+      "val_ppl": 58.371060196183635,
+      "time_s": 37.457942962646484,
+      "steps": 273,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play outside in the park with her toys. One day, Lily's mom told her to go to the park to the park to go on the park.\n\nLily asked her to the park, \"Look, Lily! You can have a big box.\"\n\nLily asked, \"Yes, you can't wait for a time.\"\n\nLily said, \"Yes",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree in the tree. She wanted to get in the tree and put it in the tree. She wanted to the tree and see what was inside, but she could not find it.\n\n\"Look, Lily, I found a big tree and pretty!\" Lily said. \"It's very pretty dress and that's starfish!\"\n\nLily said, \"I want to go home",
+        "Tom was sad because": "Tom was sad because he had never seen before. He had lots of fun, but he was not able to do.\n\nOne day, he saw a little boy named Timmy. He wanted to play with his mom for him. He asked his mom if he could not find a big box. She said, \"I want to be careful when I want to be a letter together.\"\n\nLily smiled and said"
+      }
+    },
+    {
+      "epoch": 22,
+      "train_loss": 2.069533238044152,
+      "val_loss": 4.057100695085498,
+      "val_ppl": 57.80646930374776,
+      "time_s": 37.49998211860657,
+      "steps": 286,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys, but her mommy. She had a big smile on her mommy and daddy. One day, Lily's mommy told her to the store to buy some money and daddy. Lily was very sad for her, but she didn't want to put on the store. Lily didn't want to put her favorite thing. She didn't want to put on her toy",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big box of water. She wanted to pick the box and put it in her hand on her hand. She took a big hug and put her hand on her hand on her hand. She took a big hug and said, \"It's okay, Lily. I love you and I love you. I love you and I love you and.\"\n\nHer mom smiled and said, \"Thank",
+        "Tom was sad because": "Tom was sad because he was not sad. He wanted to make his toy car, but he didn't want to make it safe.\n\nBut then, he did not want to make his toy car. He tried his toy car, but he did not want. He tried to get to get too late. He was not want to help.\n\nHe got his toy car, but he did not want to"
+      }
+    },
+    {
+      "epoch": 23,
+      "train_loss": 1.9615308138040395,
+      "val_loss": 4.105893375144107,
+      "val_ppl": 60.69694547553126,
+      "time_s": 32.322733879089355,
+      "steps": 299,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. She loved to play with her toys and play with her toys. One day, Lily's mommy said, \"I love you!\"\n\nLily: \"Yes, Lily. We can I have a new friend.\"\n\nLily: \"Yes, Lily. We can't be fun.\"\n\nLily: \"Yes, we can.\"\n\nLily: \"Yes, we can.",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree and looked at it. They saw many leaves and yellow truck. They had fun and had fun.\n\n\"Look, Lily, Ben, I found a big box in the box in the box,\" Lily said. \"It's okay, Lily,\" Ben said. \"We are not to play with. They are not happy.\"\n\nThey went to the box and had a",
+        "Tom was sad because": "Tom was sad because he could not find a big tree. He wanted to see his mom with it. He tried to get there, but he was too late. He had been so fast and started to cry.\n\nHe went to the tree and started to cry. He saw a big tree and had been scared, but the tree was too late. The bird was still sad and had never seen the bird."
+      }
+    },
+    {
+      "epoch": 24,
+      "train_loss": 1.7439147325662465,
+      "val_loss": 4.203026800503133,
+      "val_ppl": 66.88848304382897,
+      "time_s": 29.297161102294922,
+      "steps": 312,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys and play with her toys, but Lily's mom. Lily felt sad and didn't want to play with her toys.\n\nLily's mom told her that they can make the park for her that they can be fun. Lily helped her mommy put on the park. But Lily didn't want to put her mommy put on her mommy put on her away",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree and wanted to play with her mom. She asked her mom, \"Mommy, Lily. I want to put you want to make you want some cookies.\"\n\nHer mom smiled and said, \"I want some cookies!\" She put her mom went to her mom to her. Lily was so happy that she could make a nice spot in the time.",
+        "Tom was sad because": "Tom was sad because he could not find his toy house. He wanted to make it with it. He wanted to make it go to the box of water with it.\n\nTom's mom told him that they did not want. She says she can be careful and make it safe. She says yes, but they can be careful. Tom will be careful with the box. Tom is very sad and Tom is still"
+      }
+    },
+    {
+      "epoch": 25,
+      "train_loss": 1.7150783447118907,
+      "val_loss": 4.224340383685208,
+      "val_ppl": 68.32941748188897,
+      "time_s": 29.611618041992188,
+      "steps": 325,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play with her toys and her toys, but it was not happy. She loved to eat some friends. One day, Lily's mommy told her to be careful.\n\nLily: \"Mommy, can I want some cookies!\" she asked if you want some cookies to go to the ice cream to her mommy said, \"Yes, I want the ice cream!\"\n\n",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom and asked her mom what was wrong. Lily told her about the old man who didn't want to be happy and they went to be happy to the park.\n\nThe man went to the park, and the park, and the old man. He saw a big tree in the tree. He wanted to see what was inside, but he was too late. The man had seen the",
+        "Tom was sad because": "Tom was sad because he had never seen all. He had so tired that he could not find any more than ever."
+      }
+    },
+    {
+      "epoch": 26,
+      "train_loss": 1.5690891926105206,
+      "val_loss": 4.308046390308404,
+      "val_ppl": 74.29520324168695,
+      "time_s": 32.40336513519287,
+      "steps": 338,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Lily. She loved to play outside in the park. One day, she saw a big tree. It had a tree and wanted to go to go to the tree. \n\nLily: \"Oh no! It's so pretty!\" Lily. She put her mommy said, \"Let's go to the tree and be fun!\" Lily. Her mommy smiled and said, \"Yes, we can!\"",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree and saw something strange. She had many smoke coming out the sky.\n\nLily was curious and wanted to see what was. She asked her mom and asked her mom. Her mom said she was okay and told her a good choice she could go away. Her mom said they went back and put her mom went back outside to the door. Lily was so happy that she didn",
+        "Tom was sad because": "Tom was sad because he could not find his toy house. He wanted to make it back. He tried to make it hard. He tried to make it hard. He tried to get to help. He hoped it to help him, but he did.\n\nBut then he heard something else heard something. It was a loud. It was a voice. He saw a voice and saw a voice.\n\n\""
+      }
+    },
+    {
+      "epoch": 27,
+      "train_loss": 1.4876222060276911,
+      "val_loss": 4.369700962163727,
+      "val_ppl": 79.01999819680175,
+      "time_s": 40.36806130409241,
+      "steps": 351,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. She loved to play with her toys and her toys, especially her toys, especially her toys, especially her toys. One day, Lily's mommy told her that it was not to her that she didn't want her to clean up her toys and put her toys away.\n\nOne day, Lily saw the park with her mommy said, \"Daddy, I want it!\" she asked",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big tree and wanted to climb it, but it was too high. She ran to the tree and ran to the tree. She saw a big tree and shiny one came and saw the tree.\n\n\"Wow, that is an oppet, something to play in the tree!\" Ben said. \"Maybe it is very special to do. I something to do with it.\"\n\n",
+        "Tom was sad because": "Tom was sad because he had been playing all day, and Tim's mom told him that he didn't want to leave the park to play with it.\n\nTim was so he wanted to leave the park, so he decided to go home. He tried and he tried and tried, but it was too late. Tim had to got sad and wanted to climb it on the park. He tried and tried to climb"
+      }
+    },
+    {
+      "epoch": 28,
+      "train_loss": 1.339149025770334,
+      "val_loss": 4.436715881420464,
+      "val_ppl": 84.49698738004959,
+      "time_s": 42.475598096847534,
+      "steps": 364,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. She loved to play with her toys, especially his toys, especially his toys. One day, Lily's mommy asked her to clean up her toys and put them in her toys. Lily didn't want to clean up her teddy bear.\n\nLily's mommy said, \"Yes, I love ice-cream.\" The end, Lily smiled and said, \"I love you to put them",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big box of water. She wanted to pick it up the box and put it in her hand. She tried to pick it up.\n\n\"Oh no, you can I don't want to be careful,\" her mom said.\n\n\"That is a nice idea, Lily,\" her mom said. \"But first, you found a nice statue. It is a new hockey",
+        "Tom was sad because": "Tom was sad because he could not find his toy car. He had a toy car in the car. He thinks it is too big and more. He likes to make them. He thinks it is fun. He thinks it is too. He does not like his toy. He thinks it is fun. He thinks it is too. He thinks it is things to make noises.\n\nHe does not want to make"
+      }
+    },
+    {
+      "epoch": 29,
+      "train_loss": 1.2915768531652598,
+      "val_loss": 4.489117645817454,
+      "val_ppl": 89.04284388063355,
+      "time_s": 38.6496319770813,
+      "steps": 377,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. She loved to play with her toys and her toys, especially her toys, especially her toys. One day, Lily's mommy asked her to her to her. Lily was very sad and didn't want her to clean up her toys and didn't want her toys.\n\nLily's mommy took her to the store to help her, Lily didn't want a new dress. She put her",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park. She wanted to play with her mom. She took a big bite and her mom. Her mom said they went to the park and her.\n\nThey went outside to the park, they saw a big tree. It was a tree and wanted to climb on the tree. Lily wanted to climb on the tree and move. She tried to climb on the tree, but",
+        "Tom was sad because": "Tom was sad because he could not find his toy car. He says he has to play with his toy cars. He says he is not like to make Tom is his cars. He says he has a toy cars, \"Look at Spot, Spot, Spot, and Spot. They are not happy and fell to Spot. They made a loud noise. They make Spot make the car, the car and the car,"
+      }
+    },
+    {
+      "epoch": 30,
+      "train_loss": 1.1606630086898804,
+      "val_loss": 4.576347567291878,
+      "val_ppl": 97.15887908688805,
+      "time_s": 36.219255685806274,
+      "steps": 390,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy was very sad because she was about her. She wanted to play with her mommy and daddy. One day, Lily saw a big dog named Spot. She wanted to eat her toy car and the dog. She wanted to play with Lily but her mommy said they would be her hair.\n\nLily was sad and Tom's owner. She wanted to be like her hair. She put",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom and asked her mom, \"What are you like them?\" Her mom said, \"Yes, Lily. You are a good day.\"\n\nLily nodded and Ben smiled and said, \"I love you. I love you too.\"\n\nThey took the fire and walked to the fire and ran to the fire. They saw the fire and angry. It was the fire. It had",
+        "Tom was sad because": "Tom was sad because he could not find his favorite toy train. He had been able to shoot the train all of different colors and made him on the train. He had many more cars, and more fun."
+      }
+    },
+    {
+      "epoch": 31,
+      "train_loss": 1.1272707352271447,
+      "val_loss": 4.605138504001845,
+      "val_ppl": 99.99683185156223,
+      "time_s": 33.478511810302734,
+      "steps": 403,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Spot. Spot was a big tree and made him feel better. Spot was so happy and Spot. Spot stopped and Spot made a loud noise. Spot feel the park together and Spot stopped and Spot. They made a happy and Spot feel the park together. They were happy and happy and proud.",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom and asked her mom, who was a fire in a fire. She wanted to be a fire and gave her a fire in the fire. It was very bad and hat. Lily said, \"I'm sorry, mom. I love you too. I love you too.\"\n\nLily nodded and said, \"I love you. I love you too.\" She put out a big hug",
+        "Tom was sad because": "Tom was sad because he had been going to get better than before."
+      }
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.9973659973878127,
+      "val_loss": 4.682034359287154,
+      "val_ppl": 107.98953878028291,
+      "time_s": 31.325321197509766,
+      "steps": 416,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy lived a little girl named Lily. She loved to play with her toys all day, especially her toys. One day, Lily's mommy asked her to clean up her toys and put them in her toys in her room. Lily didn't want to clean up her room and put her toys in her room.\n\nLily told her that she would put her cart away, but her mommy",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom and asked her mom, who wanted to be a witch. She said, \"Mommy, Lily, you are you like your favorite is nice butterfly. I and I love you. I love you too.\" She said, \"Thank you, Lily. I love you, you too.\" She said, \"Thank you, mom. I love you, mom. I love you too.\" She",
+        "Tom was sad because": "Tom was sad because he could not find his toy train. He wanted to make it so he tried and hit the train. He wanted to make it smile. He hoped it would be and make it happy with his toy car all.\n\nBut then, he did not know. He saw them too. He saw a big cane. It was very bad ending. He had been able to find his toy truck"
+      }
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.9349257625066317,
+      "val_loss": 4.751296280297742,
+      "val_ppl": 115.73421131052254,
+      "time_s": 32.44372296333313,
+      "steps": 429,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy lived in a big house with her favorite toy that made a new toy car. One day, Lily saw a big box on the bathtub. The dog had a lot of fun and he loved to play with.\n\nOne day, Max had a friend Billy came to play with him and had a big ball. The ball was the ball and the ball was was time.",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park. She wanted to play with her mom. She wanted to show her mom with her mom.\n\nBut then, Lily saw a big red tomato in the kitchen. She wondered what was. She asked her mom for help and dad to buy some water. She said she could have some water and clothes for.\n\n\" the big cake!\" Lily showed her mom the",
+        "Tom was sad because": "Tom was sad because he could not find his toy gun. He had found the ball for a new toy car. He had found the ball for a new toy car, and the car. The black dog was having fun together.\n\nThe black dog was not so much fun, he ran after it. He looked at the ball, and his fur. He had an oasis that made him on the ball"
+      }
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.9266228996790372,
+      "val_loss": 4.759732775359984,
+      "val_ppl": 116.71473267895233,
+      "time_s": 29.06400990486145,
+      "steps": 442,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy lived on a new friend named Spot. Fluffy was very happy because she was a new friend.\n\nOne day, Tom found a big box. It had a big tree with the tree and many colors of flowers, and made her. Lily wanted to play with her. But with her head and the bird on the bird. The bird was too, but it made him feel better",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park. She wanted to play with her mom. Her mom said, \"Dad, you're welcome to go home and go to the park.\" \n\nSo, Lily went to the park and laughed and said, \"Thank you, Lily. You are a great time to go home. You are very happy and strong. You are a new friend.\"\n\nLily smiled and",
+        "Tom was sad because": "Tom was sad because he could not find his toy train. He wanted to make it happy with it.\n\nTom's mom told him about his mom about them and they did. She said they could be careful with Tom and they did not want to be careful. Tom and Lily wanted to be careful with her. They ran to sad because they heard her a loud noise.\n\nBut Tom saw Tom Tom and"
+      }
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.8454667192239028,
+      "val_loss": 4.82573457313039,
+      "val_ppl": 124.67801987679668,
+      "time_s": 35.31971788406372,
+      "steps": 455,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy loved to play with her toys and her toys. One day, Lily's mommy told her to go to the store to buy some food. Lily was very sad because she really wanted a toy. She asked her mommy for help and they were too.\n\nLily thought about the toy, so she wanted a toy car. She said, \"I want to be many things to make",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park. She wanted to play with her mom. She took out her coat and ran to her room.\n\n\"Mom, you got home. It was very fast and wet and jumped and hugged her.\n\n\"Thank you, mom. You are very brave,\" Lily said.\n\n\"I love you, Lily,\" Lily said.\n\nThey went to the",
+        "Tom was sad because": "Tom was sad because he had been working all day. He had been able to find his toy car, and he knew it was no longer lonely."
+      }
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.8030484731380756,
+      "val_loss": 4.851407038400185,
+      "val_ppl": 127.9202519865925,
+      "time_s": 48.12584376335144,
+      "steps": 468,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Spot. Spot was very happy and had a lot of fun. She had a lot of fun. She put on her friends on the living in the living room when they were not scared. They were very sad.\n\nA new friend came to go, so he saw the living room. It was the bad, so it made the bad ending. They had found a bad ending.",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park with. She wanted to play with her mom. Her mom said, \"Dad, you got home and put her outside with dolls in the park. Lily! She put her coat and her room. She put her coat and walked over to her room.\n\nLily saw her room and her coat and came home. She saw her coat and hat. She looked at Lily",
+        "Tom was sad because": "Tom was sad because he could not find his toy car. He wanted to make it happy with his toy car all.\n\nTom's cars, on the car, but they do not listen. He sees his toy cars, a book. The car and the towel are not fun. He says, \"No, not. We have that will not make you have fun. We should be careful. We should be"
+      }
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.730068775323721,
+      "val_loss": 4.914965050423193,
+      "val_ppl": 136.3145455836106,
+      "time_s": 49.349130153656006,
+      "steps": 481,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy lived in a big house with her toys that made a new friend. The dog loved to play with him and eat lunch. \n\nOne day, Lily's mommy asked her what her to go out to the park. Lily was sad and didn't want to go away. Her mommy said, \"I'm going to the park and play with your toys away.\" \n\nLily asked",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park. She wanted to play with her mom. Her mom said yes and went to the park with a big smile. She wanted to play with her mom. Her mom said yes, and it was very happy.\n\nWhen Lily took the park to see the park, Lily saw the old man who was very curious. She asked her a new pear from the hole of",
+        "Tom was sad because": "Tom was sad because he could not find a new toy. He had an idea!\n\nTom's mom took him to his toy car. He took it to the car, and his toy car. They looked at it with them. They looked at him and saw many things with a big, shiny ge.\n\n\"Wow, that's cool! It's cool!\" Tom said. \"Maybe it did"
+      }
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.7263123026260963,
+      "val_loss": 4.911884716027316,
+      "val_ppl": 135.89529724423286,
+      "time_s": 41.251734018325806,
+      "steps": 494,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Fluffy. Fluffy loved to play with her toys and her toys. One day, Lily's mommy said, \"Lily, Lily. You are very sad and asked her to help her. You need a new friend!\"\n\nLily said, \"I know what you want to say, \"I to say, \"Okay, mommy.\" But you can I see the park, but first, he is",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park and asked her mom.\n\n\"I want to be a big tree and nice spot. And I love to put on, Lily, you and dad!\" Lily said.\n\nThey put the letter in the sack. They wrote \"A new hockey stick and puck.\"\n\n\"I have some paper,\" Ben said. \"But be your shell is",
+        "Tom was sad because": "Tom was sad because he could not find his toy train. He had many cars, and they were going to make it fun.\n\nTom's mom hears her and comes to see what is wrong. She is angry and worried. She says she did not want her. She says she is going to get her room and find the engine. She says she will not want mom to go to her.\n\nSara"
+      }
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.6823920470017654,
+      "val_loss": 4.960960752499317,
+      "val_ppl": 142.73085907413628,
+      "time_s": 34.23050379753113,
+      "steps": 507,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Spot. Spot was very happy and had a lot of fun. One day, Spot were playing in the park. The dog looked up and made a ball out. The dog was very sad and tried to run away. The dog was mean and tired. He wanted to run away and he could help the dog until he the dog's owner came to the dog and. He wished he could be careful",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw her mom in the park. She wanted to play with her mom. She took turns playing with her room and put her cart away, but she never put her cart away, but she important to put her cart away, so she important to put her cart away, so she put her toy car away. She didn't want some pap her toy car away and never got hurt and had to put",
+        "Tom was sad because": "Tom was sad because he could not find a new toy. He had a toy that he loved to play with his toy car all. One day, he went to his toy car and he went to his toy car. The car was very happy with his toy car.\n\nOne day, Tim saw a big ball. He wanted to play with the car and his toy car. He said, \"Can I play"
+      }
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.659119188785553,
+      "val_loss": 4.985744999487873,
+      "val_ppl": 146.3125371980183,
+      "time_s": 28.7341890335083,
+      "steps": 520,
+      "samples": {
+        "Once upon a time, there was a little dog named": "Once upon a time, there was a little dog named Spot. Spot was very happy and had a lot of fun. One day, Spot were playing in the park. The dog was very sad and wanted to play with Spot.\n\n\"Look, Spot!\" Spot!\" Spot said, Spot and ran to his tail and fell down. He made a loud sound. Spot and ran and ran and ran to his tail. The dog ran and bites",
+        "Lily and her mom went to the park. Lily saw": "Lily and her mom went to the park. Lily saw a big dog named Spot. It had a sack and Spot. They ran to the park with the park. They saw a big tree and had many things. They liked to laugh and laugh and laugh.\n\nBut then, Lily heard a loud noise. It was a boy named Tim. Tim wanted to play with the park with his house. He said, \"Look, Tim. Let's",
+        "Tom was sad because": "Tom was sad because he could not find a new toy. He had an idea! He took a big box with a big box. Tim's small, his mom. Tim's fun, his mom.\n\nTim asked his mom, \"Can I try to fix it now?\" His mom said, \"Yes, you can.\"\n\nTim was so happy that he started to cry. He made her laughs with"
+      }
+    }
+  ],
+  "total_time_s": 1400.6115939617157
+}
